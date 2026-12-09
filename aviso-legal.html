@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHN0eWxlPi5ke2Rpc3BsYXk6bm9uZX1AbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOmRhcmspey5se2Rpc3BsYXk6bm9uZX0uZHtkaXNwbGF5OmlubGluZX19PC9zdHlsZT48aW1hZ2UgY2xhc3M9ImwiIGhyZWY9ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBRUFBQUFCQUNBWUFBQUNxYVhIZUFBQVFwRWxFUVZSNDJ1MWJlM0JjWjNYL25mUGR1OUxxN1ljVVMxcHBWeXZKZG1UeWNKVTRjWUZzRWpjVUNpRkp3L0pvcGlYbE1XUktNd050QjlveUhSVkNlZldQMGdHbVVKSVo2SU1rQ1BxZ1lTYmwxU3FCSkVBRXhrNDJWb2dscmJSNjJMSWR2WGYzM3Z1ZDB6OTIxMW5Ma2lXSE9MR3B2NWs3cTlYZS9lNTN6bmZPNzV6ek85OENGOGZGY1hIOGZ4NTBuajFiZjUwVnpZa0VIQUFHQUovaFBwUEF1dmRkRUtOYzROTWxKVUp2YjI5Vk5CcHRpTWZqOWRkZWUyMTRyWW1LOC9DRjRBSlVYS2lVbTNNdmV0M25JMGQyVmxaWFhpV3Exd1hXdGptT3V4bFFJMWJtRkxyTXpNdUJ0ZUk2ampEVGhPZDdCMFRzazhQRG1hZks1aXJOYjg5SEJaanloYlhFV25hRTRMek9NTzBCOUdvaTZqVEdPRVFGY1l6alFGVW1iR0FQS29GSklWWnNWa1htckdBTE03c0tXUUJqbVpSVFFlQi9mMnhzYXZDbFZzUkxvUUF1N3BEMjlQU0Vja3RMYndMcmV3SGNhQXlIQ3VZT0VQRkpsRlBSbktoT2t1cTBrcWFaK1FRelY3cHVxTlVZMHlpaWdZcmRzclMwbkRZT0s0SEN6SndWSyttY1p4OGNIeC8vYnRuNjlaVlV3TWxkYis5b3Y4TWhmTmlRYzFsaFZndUFRRVFRMGFPcStMRUtuaFRZL1VHZ3FVd21rd0dRV3psaFgxOWY2T0RCZzVFVEoyYTZaNmFuTnhrM2RHWGV5M1ZEc1pVTk5SR2gyYy83UDZrTWhUNSs4SmxmUGxJbWc3NmNDamhwZ3BGSVpFOG81SHlXbWZkQ0ZhcGlEYk1SRlFYeHcwVE9BM2JlUGp4OFpQam9hdk1raytDalJ3dnJHQmlBRlBIajFOaW95bGYyOUZ6cVNiQ1BXRzlqb3V2OXdBcUliaHNhT3Z5dDRucG90ZStlRTNRdkthNnRyZTBqOFhqVTYrenMwSTZPYUs2N082N2RYVEh0akVlL0VZdkZyams5S2lUS3d4dWRTYm5KWkxKMDN5bm8zOVhWVmRFWmpidytIbS83d2ZidE1lbmUwZkdwc252TXl5RTgrdnI2T0I1dnZ5OGVqMms4SHJQeGVNenI2b3ByTE5iMldDd1N1YTc4L21RUzVpVnd0ZElPbnlKZ1BON3l6bmhuMjBKblYzUmc5KzdkTFM5R0NYU1d3a3RMUzh1V2NEajBWWkMrVWF4NHpFNElBSHpmLzhUWVdPYXZBZmpGUmVnNU1zbFRRbTBrRW1sMVEvd0ZKbjYxS3Q4NFBEeDhFSVZFS3Rnb2lHMVkrS2FtcGtzcUs5M3ZNTk4xWXExbkhCTUNzQndFd1oxalk1bS9MeTZxQkl6bk1xMHR6ZTNNejgvUHpUNC85MEJkWGExanJYOXZYVjNvQi9QejJVelpKdnpLQ2lBQStwckxMdHVVMStEN3hqaFhTR0E5TnV5cVlsRkViaytuTS84QndEMkh1NzdXa0JKT3pNM05QN0pwVTgyekFIKzlvV0h6OStmbTVpYktRdlNMVmdBQjBDdXZ2TEx4eE5MOGcyRGFLMVo4WWpZQXFmWHM3ZW54ek1ORjRmMVhLT1hXNHVYT3pTMCtYVjlmOTR5cS9sTWswdmJObVptWjJmV1VZTllUdnJtNXVjclBMMy9lTWM2dEVpQWdCak96OFhMMi9XT1RtZnRmWWVGWFdvTTdQNy93VEYxZHpZTG41VDg5UDc5dzczbzF4Sm1xTXZUMTlYRW81UHlCY1p3N3JMVldJY1JNUnF6ODYvamsrQmVMWUhNK0NGOGFmbTh2M0V4bTZsNW0rbkUwR3ZtN0loN3gyVm9BQWRCang0NWRKZGIvSEJFM0tDQ0FHbFU5bHZlQ055MHNMT1RPeHhwK2Fnb0t3TFMydG4wMzcrZitzbjVMemJQenp5K20xd0pGWGl1M2IyMXRqV1N6aTM5S3hPMnFLbEFsWXh4UzBOOU9UazRlTDA0b09QK0dBa0FxbGZJWSttZHN6U2ZPRkJGNDdSQWpiMUNWRzBvZ3c4eEdyQnhoZHY2eGFDRVc1Kyt3QUp4MGV2SnhFVG5VM056MDFySVFmVVlGR0FBYWk3VmVVMTFWK1NFaWFoUVJVbFZsTmlERDl3OFBEODhsRWh1THNlY0JLSkxuMlU4Nmp2UE9ucDZlMEdvV3k2ZFdZZ1doSE1mOWMyTk1sMWdwRVJ2RzJpQUE3RDhEb0lHQkM0SzdFd0I4NU1pUkVUREdGaFptYnkzSnNsWXF6QUFrRW9tME9nWkR6RlNsU2lpYVA0dTFReVBwOFYwbjY5d0xnOEEwQUNRYWJiM2VXdHlWeVV5OHJTeU5QczBDR0FBcUs5MGJITWRVcTBJSVRBQ0VDQkRWL1VYaERTNGM5dFlDUURvOThTZ1lEYTJ0clpHU2E2eW1BQVVBVXIwVjBNTGY5SUtjVERvR0FJbFhsa3Avc1ZZUXVJWWZkeHk1YnFYY3prcWZzZFoyZzBDQWtxZ1VXUjJGQU0ranFBRU12R3lMcDc2K1BpcUd0Wk9LNysvdjE3SVVlQ05ZQUdQTS8waGdid2Z3dGZJUG5YTC8zN216ZlZzdUovSGl4bE1aSXdObTNvUnp0L3UwTWdrcnZmbm9SejhxRzloaG5DRXNLd0NJOFA2S2NQaDl2YjI5N3VEZ29MOVNBUVFBd3BXZGJITFZJcUpFb0JkMFRCQ1JHQUJ0ZXVraUFKVUpxNnVVdW1BMitNQUg3dHBlMWJDcGV2SEVZcFd2dnN3ZFB4NSsrcm1oc2VPVHg0K0hla0xMenozOFhIN0ZodHBWNXFQaDRlRzV6czZvTnpzN3V3M0FlT25aemlsTHl1VkNqbVBJRnhGU0ppZ0RwRVlWWU9KWGI5bXlwYmIvK1BHRlh5RUtVREtaNVA3K2ZubEJjTUtYdnZURnFudnV1YWV5cmk3Y1JZU2RSTlN4dExRY0QxZFdoWjc4NmM4dUIxRk5McHZ6Zk04NzZnWCtyT2ZsRDdpR2p0bFVibTdYOWk2WFFzNXpUd2tQSUpYeXl0Ry90TVprRXR6ZkQrdTZGY2ZDNFlxT2NnV1ljclByN043aFc5KzdNZ2hzSEdBQkVSVndVYTB4cGo0Y3JqaDg0c1RzL2tRQ0pwM2VjQnBNeVdUU0ZIMVlVNm1VRWhIMjd0M2IxTmhZLzlzTm0rdmY5OWlQSG4wUE8vUmFGZGx0cmRiVzF0YlpwYVdsdzFad1dOVCs1UGpNc2RTeG1aa0ROWFUxV2FqdXplZHpiMUxWZmNTMHlVS01xc1Jyc3RsYjZ1dXJZNkZRZUd4NWVYbWhQSzF2VE1Ha0FhbXBDbCtUeStmblptZm5oMHFmbmVKN3FvcGR1M2JlbVYxZXVxOFFCVXpwYzh2TVJrU2ZHQjRaM2J1R3FaMG1lQ0tSTUFNREF5ZXBxZmU4NTQ3SW9kVGgyeGFYRjErM09EOWZiVnd6VDBSUFdLcy9xcTZ1UDdSLy8vNlo5YlRaMjl0YlB6VTFmcFV4NXZXRytSMk9ZMXBWWlZvRmc0N3J4UHdnYURRd253cUZxNytjU3FVV0FaaEVJa0VEQXdQQnJrdDNmR1E1dHpnME1qTHhqUkp6UmF1UUg5MExjOGQvQ0tKR2EwV1pIUVlVUkNSc21LME5Qanc4UFBhWjRnU1VUQ2ExREpXcGpJQ3dBSERUVFRkVnoweFAvdzQ1K3NZZ243L0dDMndtbTh2Mmg4TVZBME5EbzBPcjFTZkpaSktLYzY2SjZpV2ZqMFJiZnQ5bDh6Y09jN08xZHNGeDNWckhjWkROWmc5cGdQZU5aaktQOVBUMGhGS3BsTGRyMTQ3Ymw1YVdGMFpIeDcrenBnSjZlaUtiODNuekEwTjBoVmkxVnNWd29iV2pSSVdDd2crQ0Q2YlRFNTg5MDA0bGs4bHRvNlBQdm50dWR2NHVFV2tDOU52WnBlVXZiMnVOUGpZNE9EajNncFhBRlBzQkd3MXJWRWFyQndEUTB0S3lKZVNhTHhyRGJ4R3hnZU00c05ZNkFBTFBCbmRseHFidUsrTXFUeUZNYVRYeXM3bDU2MitFdzFWZnF3NVg3VmhjV3ZTWjJTMkZReUpTZ01pS1BHYXRQRlJiVy9NMHMvdnN3c0xDcktxMkFISnBkVlg0RFNKMm4ySGFsdmY5SDF1cm4yUjIvL2Z3NGNQekJWZzU1ZG1VU0lDQUJKcWFtclFNSURjYVNVeEpvR2hiMitjY2wvNDRDQUpMUk1UTXBBRGw4L2J0azVPVEQySkYvM0pOV3J5bnB5YzB0engzYVNXWit4elg2ZlY5UHlqY1N3Q1VWQUhtb21Fd1FWU3NpR1FCMURBQVpvWXFJQ3JmOWp6OWkwd21reXA3c0Vra1FBTURHNk90ejdKWlk2UHRrVWVNdzY4VkVRRVV4QVJWV3JZQnJoMGZIMDloUlZOMU5VYUlabVptYUdGMllhcGgwK2IvREt4ZlRjUWgxM1ZiaUpUcFpHU0FWVld4S2dyQUtCQmlBSVlaZnFBL0ZkVS9HaGtaNzV1Zm56OEtBSWxFd2ttbjB3SkFpeEhFM2JXcnEyUFRwazJKMnZyYXQwV2o3YmYvMWszN3J0N1VVRDNwdXVHbGZmdjJJWlZLYmRRU3RJUTlXN2MyL2tJa2VKZENtSWhZRmRZNFZBblMxcm5aK1FkV2txUzBYaThBQURvNk9pNnZyZzVmbDgvblh1UGxjeDNHOE9VQVZhb1NGS3lBV09PUUE4V3l0ZnFwVVdmc00zZ08rZktkS1QydnJhMzUxUUMvMlRDOXhUaW1JN0ErdG01dGV2cVNiVTMzTCtYejM3Ylp1WWtUSjd5NXhzWkdLWThnWjVIMzIwaWsrVnV1YTI1V1VRdUFpUWxpeFJmMWU4YkhadzZYeSthc0JNRnQyN1kxVmxhNmUwZEh4NzlWK21Ca1pPUUFnQU1BUGg5cmIzMHZFWDlhVlNzVW9pQml3OGF4WWgrRjJMdEhSeWQrc1NJWmtVc3V1YVM2b3NKNU40SGZ4VXhYT0k2QjUvbjV3QXUrQU5iUER6NjUvOUI2N1BUWlpKZWtlSnhBTjZ0Q1FVb3FhZzF6eVBlMEY4Q2FDakFBZ3RycWlyc1YrS3RZZSt2alJQb3ZPVTkvVVZVVmFpU2xmVmJzTGNad200aEFSWVNZR1pCOEVNZzk2ZlQ0SjR1VGxuSUVBWUN1cnE2NndQZS94NHlyQVlXb0x2bCs4QlhQdDUrWm1wb2FXNUVoNnBsUzQ0MjZnMXZoVEVJQmhaWWdWNGtKSVNkMEJZQ3ZKeExBd01EcDFXQ3g4RUdEaUFSc2VDOFI3UTFYQWt5RWd1Y3pSRVNLeFJHTDZxU291VDJkVGo5UkZwNkNjaGN5K1h5TlQ3cGJoYXlxQUd5V1gzWFo1Ujk2NktHSGxudDc0UTRPRnBUVjM5OXZWOXY1elpzMzE5WFcxbGFsMCtucGpWcEJFS2pqRkhJNExVV3Z3aHZxQW9CeVJ1czBQbUJ4T2Y5TkJUa3F5RU1RRUVHdHRSSllHNmlLTUpRS21SRXZFdE10UmVGWGE0c0pBRE0wUGo2cFlqL0lob3lvd2pIY2VPVEl4QlVBZUhCdzlmTUE1ZmdVaVVTdXFxdXJxeW9CNlFaNkdpb1MzS1FpSUNXb25PeXdxMElQcitRMGVBVjd3dFBUMDQ5WTBYOXpYRk9ocEZKZ2hJaUl5SUdDVlRVd2ptdEUwVGM4UFA1a0R4QmFwemxDVG9pZUVSRVFrd2tDZjJacEtUOVV3b2YxU3VSc2RyNVhzbGtDZ0ptWkdkNjllM2RYYjIrdlc4YnlPbVd2UVdkbjUxNWp6TytLcW9ESWdBQWlJbFdpSUxDUG9VQm42RnBhVkFCWVdscSswNHA5eUJnT01YT3B2NjhLaUhGZDE3ZjJzTy9iZndCZ1V1dDNodFJhdXBXSXdBUUYwVUFxbFRxeEhyV1dUSllLRkJOaEI0MEFLSlZLK1NJU0xDN092eXZlMnRwZDNMU2c5THBuejU0SU5QZ0tnMTJBb2FRZ1VwK1pqYlV5bk04SEExaHhrb1RPaExvZEhlM3ZaK0FQUldVSE05ZW9xaExSVTM3ZzN6azJOdld6bFFUaldyM0ZVTWdjWXRJMklvWkMzam95TXRHUDlYdjREb0FnMnQ3eVdXSStOanFhK1hncHpPM2N1YlBaeXkzZkhWaS9IaUpEeWpvYXJxalpBNUpiYmVEdkNpd0ZZQ0lpTlFZRVVmSVZmTlBvNk9qQXlteVFOaEo2bXB1YjI5bmFGdGQxczlHSnJxY0hNQkJzSUR3VkJJaEczbTRNM2E5UVdOR2ZrenEvbVU2bjh4dEFlQVBBTmpjMzNlYTQ1bU5OalMzWERBNE81c29Mb2xpczlRcTE5c1pRUmVobWErVUdFUXRpNHpFWFRxZjVOaGhsbU84QjVodWpvNlAvdmRxRzBVWVNpek1sU2VzbFVwMmRIZmVEN1cwcVd1SGw4NytYeVJ5OS93enpyZ2FDbGNiUnA2cXJhaitXU2gzNjZvbzFLeEhobGh0djNQTEUweisvM25FcXQ5WFdWbCt2ME5EeVV1NDcyV3orbXpNek05Tm5zZVl6Q3JQZTRhYlRGaCtOUmh2aXNiWjd0M2ZIOHZGWTI3SEd4c2FhRFNyK2xGUTlHbTM3OHZidG5kbWJiNzY1YXdWMjBRb2NvMklIYUxYcThhemE0NnZWNEJZcmpzQ3VOMEloVzAyR05ydXU2NEwwaHpNek0wdll3S21ObFl0WHF4bFNyVHd5a2I2akdBNjV6SVdrbkY5TUZXZ3hMcm9ncmNJaHZDZ0Z2R2lXMXhoenRZcG9SVVVGRi9pR1V4YTJFY3NUWm1xM2diVXp4MDdFQzRuTWdLNFN2Y3JQRTBzUllOZmxHTTZWQWdRQS9mS1htU091NHg0bFpzN2w4dGRFbzlGWUtnV3ZWTDBWVDRHWDRuajVWZnFmRjQxR3IyV0R0NEJoSExmaWh4dHdJVDFiMzhZNXRJSWdYRlYzdCtjSFdZVTJxWHFQdHJXMWZyQnIyN1pHQUZMa0JFcHh2UHdLQU5oWVcvTXRoT0MvaktFNkZmMzNHL2J0K3dyTzQ5UGlhNXB3VzF2emF4WDZvT3M2elF5R3RjRUpLRDNpaE55VTV3VXBhLzBKSW5jSkFNaDZEUnh5OWhEd2RzYzRyMUpWQkJKOElaMmUraE1BM2t2ZG1IMDUrbndNUUtxYnFpOXBxS2g3aDJ2d1ppSnpnekVHUkFUREJ0WmFXQkVVamhjWERsZ0gxajhJMVlmVnd3TmpVMU0vZXhHbDhYbWpnTk5pOFBidDBaMitMOTFCRUhRMmJXM3NycXVyUFRZOU5mM3pyT2VKS2kvVTE5ZVBIamh3WUdURjl4VVgrRytLYUVWbzJpamhlVUgvYm1pOXhNcEpKQkpPOFdSNCtmVnJLZlRGY1hGY0hCZkhlVGYrRHpmVklVRVBaQ2xqQUFBQUFFbEZUa1N1UW1DQyIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ii8+PGltYWdlIGNsYXNzPSJkIiBocmVmPSJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUVBQUFBQkFDQVlBQUFDcWFYSGVBQUFRUzBsRVFWUjQydTFiZTNCVVpaWS8zNzNkbmM2RGhJZEpzQXlKb3lETFk1QkZkblZBUlVwcndSckZyUmxCV1hlbmRxZmN6S3hXMWdXMHByWUt2V1F0ZDZuZEF0SGFGUkVkRjRwbk8xbkVoQUdua1NBTGtrZVRCNTEwNTlYZFNTZWRkTktkN3ZUcmR0L1hkL1lQNzJXdmJSS2FSMUNuK0twU0ZXNjZ2L3VkMSsrYzh6c2ZBTGZYN1hWNzNWNjMxOVF2UkNRV2k0V3RyYTAxSUtJQkVWbjFoOUg5YmxEL3puSWN4L3hSQ0t3SmV3UDdHQ3dXQ3dzQVpDck9hWmdDd1JrQUlJUVFCUUFVN2ZuKy9mdHpGeTlldkpBUThtQnVibTRwcGJUSVpESVZzQ3hyU2lhVEVWRVVlYVBSR09ONVBwcVZsZFhKODd6enhJa1Q3WVFRVWJjM0N3Q1VFSUkzNjd6a0pnc09oQkFLQUZCUlVaRzFaY3VXNVF6RHJKZzJiZHJEaEpEN0FhQ3NvS0FBQUFCa1dRYTMyeTNJc3R4R0tRMnpMR3RnR0FZTUJnTVNRdTZJUnFPeG5Kd2NYMVpXbG90bDJYUER3OE5mTGwrK25ML1ppaUEzdzlVQmdGRXREcTJ0clQ4dUxpNSt3V1F5UFdzMm0rL056czcrMW5jVVJZRm9OS3FrVXFrQUlvN0lzcHhVOXpHbFVpbFRQQjVQbVV3bUpTY25KOHd3VEI0aEpFOFFCSzhnQ0dkQ29kRGgxYXRYKzdWMzM2Z1N5QTBLejJxQ256OS9mdm5jdVhQZktDZ29lTkpzTmhzUUVTaWx3TElzSkJJSlNDYVRmWXFpT0dLeG1FMFV4VXNNdzdpYm1wcUdYbmpoaFJBQVVBQUFqdVB5Rnl4WThLUEJ3Y0ZaQlFVRkpmZmRkOStkUlVWRlM4eG1jMWtzRnB1bUtFcE9ibTR1bFdYNXdNNmRPOS9kdTNkdmhGTEthRjUzcTBHT0JRQ29ycTYreStmei9UWVdpMG1JaUtsVVNxYVVJaUppT0J3ZTdPM3RmYisrdm43TlN5KzlsRGVoRlFnQlFpYTJ4ZWJObStlY08zZnVlWWZEY2NUcjlZWVFFVnRhV2hvZWZmVFJlZnJ3dTJYb3JnbmYyZG01TVpGSURDSWlDb0lncDFJcFJFUU1Cb1BPN3U3dWwvZnUzVHN6SFNkMEtaQlIzWjdvOStZNGp1RTRqbEgvenJEc054UElKNTk4c3R6cjllNEtoOE1wbDh2VnZXUEhqdFc2VUNSVEtyeDZNS0lLWDZsWldoQ0VKQ0lpei9OQmo4ZXpaY3VXTGJsNlQxSFQ0ZlVlanFoS1ovUjduRHg1Y3RIUTBOQ0pRQ0NnZlBYVlY2OEJBREFNQXpmd25xc0xyN3Fwd2UxMmY2eFpYUlJGU2JYNnFZYUdobnUwejZzRkRaa2lJMXh4QzQvSDg4dFFLQlRyN3U0K3JJWFRUWDh2eDNFTXd6REFjVnhPTUJqOHZTcThLQWlDTEVrU2VyM2VuZnJDWmNxczhPMXdZbFZ2dU52djk5dDdlbnJPQUFDcmVneTVhVEhQc2l6TW5UczNLeEFJL0I0UlVaSWtVUlJGbVZLS1RxZnpGZDJCbU84QWpMVmlqbkU0SENmYTJ0cnFBSUJKRDVuclRwTU13d0FBNU5qdDlrT0lpS0lvaXBJa1NZaUlQVDA5cjZtSE1FNDVBRjNkR3dnQVFGdGIyN0dPam83UGRNb2gxMjE1UWdnOC9QRERNeG9hR3Q1VDNWNUtwVkl5SXVMQXdNRGJOL3lTS2NJR2w4dGxjemdjLzY1aDBYVWpMd0FZcTZxcWZwVktwV1JabGhWQkVHUkV4TUhCd2Y4RkFDMmRmZWZDcDJlcG1wcWFHVTZuMDExWFYvY1hBQUJxTTNYTjVTMVVWRlE4TkRRMDFLNGh2cUlvU2pRYWpkZlUxTnh6WFJ2ZndnS3RycTV1dGQxdWI5MnpaMCtPMXFCbHJFVUFnSGZlZWFma3dvVUxCeW1sS0lxaUlvcWlyTWI5ZjZTQnovZXhGVGNBQUxTM3Q3L2IwdEt5UzYrWWpLMS84dVRKWHdlRHdRQWlVa0VRRkVWUk1CS0p4S3FxcXU3VUtyYnZNeGVCaU15ZVBYc0t1cnU3VzJ3MlcybEdaOWJTMkpFalJ4YmI3ZlptV1paUkVBU3FGVHN1bCt1L3IwbWIzK0hTd0sram8yTlRhMnZyN296T3JTbkFicmNmamNWaVZKWmxXUkFFS2ttU0lnZ0MxdGZYUDY3dkJiN25pNmlzVko3RDRXaXNyYTB0MFh2NGhMSGYydHBhRW92RkVwSWtZU3FWb29JZ0tJaUlvNk9qdlJVVkZWbVRidkk5QlVTbjAvbDJlM3Y3YTVPbVJRMDR1cnE2L2xwcmEwVlJSQzN2ajQ2T1Z2MVEzRCtkbnJ0OCtmSURUcWZUT3A3eDlLQ0FBQURaMmRrL0F3QWtoQ0FpZ3NhNEpCS0p2cHRObzAxNURCQkNFUkdXTEZuU0pJcGk2b3N2dnJoWGxZdDhTd0VNd3lnQXdKak41bmxxL0RDRUVGQkxZVkFVSmZoZHk2TXIwREkyd3Rteloxa0FRRm1XTHhVVkZUMm1lL2IvQ2xBcktOaTNiMStKMFdpOFYxVUlVVnRMVFp1NXR5cDlwYzBLTlBJRVdKWkYxU05SM3hGT2hrbUJRRURqRE90aXNkaURBQUNQUGZZWWpnc1dyYTJ0anlxS2dxSW9Va21TVUpabDFCcWZvYUdobTU0QzlVVEhaSlNZYnJGTGw4NHQzTE5uVDQ3RllqR2x5ekRlL0VCVGp0VnF2YWUrdnY1d09nNThBeEdOUm1NV3d6QkFLVVhWM2E2a3h1enM3QlhsNWVWR2htRWs5U1hYeGNaeUhNZHMyN2FOTUF5ajZLMEpBQWFPNDBwWHJGaHhkeXFWS3AwL2YzNnhMTXVNMysrZmhvZ3p6R1l6WXphYm95TWpJeklpOWxJcUc1cWFtbGdBQ01peVhFOEljV3VFeU5HalI5a05HellvNnI5UkpXMEhubmppQ2JKOSsvWUNRa2hFazRGb2g2cXNyS1JidDI2ZHQzSGp4czhYTEZqd0kxRVVrV1Zab2dLaHdqQU1lL255NVExTGx5NzkzZG16WjluVnExZkwxOWhZRVpabEZVcXZFTGpNa1NOSEZwYVdsaTR6bTgxL1NnaVpsa3dtQ3lSSmtxUFJLTTNMeXdzTGdzQkhvMUZsOXV6WnM0dUxpMDNCWVBDK21UTm5McGt6WjQ0cG1VejZaSm5hZkw3K0NNOG5vS3lzMU04d2hzL256SmxUKzdXUmtkR0JPU0dFWUVORHc3NVFLTFIxN2RxMS9kb3pBd0JBWldVbFZSOTRWcTVjdVhmaHdvWC9pbDhIUHlHRWdLSW9ZREFZWU1hTUdmOUFDUGxFeFlXcmVRRkJSRVpuYVFBQXFLcXFXalp2M3J3MWhKQ2w2dUU2RWZIMHhZc1hYVnUzYmgwSUJBTHh5VUxnMEtGRFM4eG04NXJjM055bkN3cnluc25QWHdEUmFMUjFiR3pzenVuVHAvOTlOQnJ0dHR2dC8wd0lPWlBHR0tNa1NZYWNuSnpzU1h1QTExOS9mV1VvRklwS2trUkZVYVN5TEtNb2lzanp2SkpLcGJDeHNmRVhHZ2xTVzF0cjBBaFByZGJXaHB6NnZZOGNPYkxzNU1tVEx6c2NqdDk1UEo0djdIYjd0Z01IRGp3S0FObFhBY0lyMU5aNDFIbGRYZDFDcjlkclFVU1VaWXBqWTVHNElBZ1lpVVJ3WUdEQTh0NTc3eFVCQU5oc05pTUF3SWtUSnlvLy9mVFQrZU1XYzlvRGp1Tm05L2IyOXVxTElVRVFrT2Q1S29xaXd2TzgyTlhWOVd3R3JwOVRYVjM5ZkRBWWJBbUZRdkhPenM1YXE5VzY2Ym5ubnJ0UFB3L1FLekdEOUVaMDFQcVZGTzUwT3RlRXcyRWZJbUlrRWhIRDRUQkZSSXhHbzkwTkRRMkxOVTlZdFdxVm1lTTQwNFNUSVMwdVB2end3L1hyMXEzN2JWNWVYaDRoUkdZWXhrQUlBVW9wR2d3R29pZ0tqSTJOVlkrTmpkVTRISTYyK3ZyNlRxdlZHdjNnZ3c4SzgvUHpseEJDSGpjWUREOHRLeXRiME5mWDEyMjMyOStycmEwOXRYUG5UZzhoUktDVWttM2J0aEVBZ0VXTEZwSEN3a0tpNW1kYVdWbUptUUtzZmhCNytQRGh1eDkvL1BGVGhZV0Y4eVZKb29oSVRTYVRJUjZQKzF0YVdsWSs4c2dqYm4xYW4zUlVWbEpTa24zdzRNSG5nOEhnaUVxQ3lwSWtTYWxVU2trbWs0bzJBRUZFak1makdBcUZBcEZJeEJVT2g2TnExa1JFeE9IaFlkdUJBd2RXcmwrLy9vcld0Wkg1VGE0ZmpBQUFOVFYvV01EemZGU1daVVdTSkNvSWdvU0k2UGY3TDNFY2w1TVJVYXJ2OXI3ODhzdGxZMk5qNTZQUktPcVhKRWtvQ0lLczB1SlVleTdMTXFwdTJPUDFlbDlldTNadGx1YnFOcHZObVA3eVhidDJGWjgrZmZxUnJxNnVYNTQ3ZCs0ZnQyelo4dVRtelp2dldMVnFsZmxhUzI1TkNUMDlQWnhtTkJXL1JEMkJtekZIcUN0NFNIMTkvWnJHeHNhM2ZUN2ZoWGc4UGlDS29pSkpFa3FTaEtJb1VrRVFSRVRFWkRLSmJyZDd0MzRrbGs2Yk9SeU9aWU9EZzI4RWcwSDc4UEF3RlVVUm01dWJiVlZWVlMvdjJMSGp4NXMyYlpwWlVsS1NEUURzZFJSVjVLT1BQaXFNeFdJaDFTQlVGRVVGRVpWb05OcGxzVmhNS3BDU0NkM2ZhclVXMkd5Mmh5ZEtRemFiN1pWRUlzRXJpa0pWUlNpSWlLRlFxS2VwcWVsSnZRSjF3R3J5ZXIxL0Z3Z0V2b3JINDlvNERZZUhoNC9iN2ZiVkdmUUExOUw5UVRnYy9seFZnQ3pMTXFXVVlqd2VWODZmUHo4L0xUV08ydzYvcVFwMHBxMnQ3Vy83K3ZvV05UYzNyKzd1N3Y2M2NEamNvVm9kQlVHZ2xGS2tsR0lvRlBwZzM3NTlzL1NDYXo4V2krV3UwZEZSbXhZbVBNL3p3V0R3VUVkSHh4SjlOdERkQ3lJM2dBVXNJcEtob2FIOXFnSWtXWlpSbG1XRlVvcDJ1LzNwQ2N0NUhhZCtGQkZsN2NDUlNBVFZNRUkxTlZKQkVLaWlLRFFlajBmYTI5dlhqeE0yVjF6L3M4OCsrNGxLcklxSUtBOFBEL2NCZ0dteStsMXYrZTNidHhlODhzb3IwNjhsYlAxKy84ZHBDcEFRRWJ1NnVuNlRUdWd5dXJhUnFQM0Fad0RBSnBQSkZNL3ppc2xrQWtWUk1KVkt5Y2xra2dJQXNDeExCVUdRR3hzYmY3NW8wYUpQTklEVExrc0FBR3pZc0VHeFdDenN1blhyTG5vOG5uY05Cb05SbG1XU2xaVlZldnIwNmJsYXFhclc3RGhPejBBQUFDUkplbkQ2OU9rTUFNQ3FWYXNNK25pZklGVFkzTnpjaC9TdXJuM1daREw1VkZrbkxqSSsvdmhqODhqSVNEMGlZaUtSRUhpZVYzaWVwOGxrRWxPcEZQSThMeUVpZWp5ZU45WE5UWlBSMDRRUWFHOXZmMDUxSUJvS2hRWTVqcHVlQ2JYR2NSeFRWVlgxRzIzYy90UlRUK1c4K09LTEpXa3VyNDNmamVwbzdGZjZMQ0JKRXBVa2lTWVNDYVdob1dGaURORHpncWRQbjc0ckdBdzBhU2t2a1VqUWVEd3VKeElKVWFYSFJxeFdhOEhWZW5ITkpmdjcrdytxZHdtb3orZkx1SzIyV0N5czFXcmRiYkZZWm1vVzNyMTc5LzNWMWRXL09IYnMyTGZDNHYzMzMxOGVpVVFpaXFJb2FrdFBSVkVVRUJHOVh1OFp6Y2daRFVZNGpzc2ZHUER1aWtRaS9ZbEU0Z29HaE1QaDRZc1hMejQ1cVNaMTFxMnFxaW9LaDhQUlpES0praVJoYzNQelR6TlJnTFozUjBkSHRkVnEvYmtHbE9yTTRpYzJtMjIvMisxK2EyQmdZSVBiN1Y1ejVzd1p6dVZ5OVNxS2dzbGtVdExHZUNxT2hVK2RPdlVuV3ArUjhYUkkvVDNQNlhTdUNJZkR6d1lDZ2FmZmV1dXR3a3pjVndPYXRyYTJ6YW9uVVovUForYzR6cHhKM2E5OXY2K3Y3MStjVHVjZk5PdHBaOXUvZjMvdTVjdVgvOUp1dCsvdTdlMzE2a0Q2aXJGR1IwZmRMcGZyMCtibTVwVlhNOWlrRmVGRTFybmE5em1PWStycTZrNzYvWDZSVW9vZWorZjVUS3N4N1IydHJhM3orL3I2Z3ErKyt1cEt6VGhwRXg2MnZMeDhXVXRMeXh2bno1L2ZZN2ZiYlYxZFhjZDlQdDgvdmZubW0yVUFZTHhtNGRNRjBkM3h6V2dhckgybXBxWm1kbTF0N1luKy9uN3M3KzkzVjFSVVpGMExxYW50MDkvZjM5eloyZW5XdGM4YVFacCtpY3J3MEVNUFphY3h3M0RMTDI1b0x6eCsvUGdpbTgzV0VJbEUwT2wwN3RmSDhUVVVOc3pRME5DbmlJakhqeC8vMlRqNFFkTFRvdFl5WjFKWVRlbUUxMkF3WkJjVkZUM0FzaXlvb0FUdzliMkNUSzY1RXEzVkhSa1ptUVVBU2xsWjJXSUErSjgwb1ZCSGxHZ1VIZ1gxOHVYVjFsUzVCZ0lBakkyTnVYaWVEMUpLY2Rhc1dZOGRQSGp3RGtLSW9GSmgzN2dlbjBhSEc5UzVoSHpwMHFYbjh2UHovNXhTeW9xaStKVisvL0hlZXpNdlV0L1Ewa3JoWThlTy9WVW9GRUpFeExHeHNjNit2cjVmajVmRHgxdHV0L3R2ZUo3bjFYWjIzdzJCMlkxMld0ZmJuQkJDbEk2T2poZExTMHYvS3pzNzJ3UUFNRG82T2hpUHg4OEtndERPODN4M1FVSEI4TURBUUhEYXRHa21SVkdLWnMyYTlXZloyYm5yaTRzTDcwZEU4UHY5LzdseDQ4Wk5aOCtlL1FiVi9VTWFVTUtGQ3hjV0R3ME43UndaR1hFS2dvRHBLNWxNNlJxdUpJNk9qdllPRHc5LzBOVFVzRUpEODZrd0dMbFZTdEJ1ZEplWGx4dkx5OHNmTUpsTWMzTnljaFo0UEo1OFVSUWJpNHVMWlpabGlkRm9qTGxjTHRjenp6elRQdDczZjdCTGY3UHpXa0xvKzNnUjY0Ym5nZVA5NTZuYTJ0cHZaSVFmMGhqKzlycTlicS9iNndlNy9nL0lHVmRtNW5OY1lRQUFBQUJKUlU1RXJrSmdnZz09IiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiLz48L3N2Zz4=">
+<title>Aviso legal y política de privacidad — Mushbits</title>
+<meta name="description" content="Aviso legal y política de privacidad de Mushbits (CARLOMI 25 S.L.).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF9F3; --cream-2:#F3EFE3; --forest:#1F3B2C; --forest-2:#2E5540;
+    --sage:#E7EFDF; --sage-2:#D8E6CB; --chili:#DE5533; --chili-dark:#B8431F;
+    --gold:#C99A3E; --ink:#1B2620; --ink-soft:#4B584E; --line:rgba(31,59,44,0.14);
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--cream); color:var(--ink); font-family:'Montserrat',sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:800px; margin:0 auto; padding:0 28px;}
+  a{color:var(--forest);}
+  h1,h2{font-family:'Playfair Display',serif; font-weight:700; color:var(--forest); letter-spacing:-0.01em;}
+  h1{font-size:clamp(28px,4vw,38px); margin:18px 0 6px;}
+  h2{font-size:20px; margin:38px 0 12px;}
+  h3{font-size:14.5px; color:var(--forest); margin:22px 0 8px; font-weight:800; text-transform:uppercase; letter-spacing:.03em;}
+  p, li{font-size:15px; color:var(--ink-soft);}
+  ul{padding-left:22px;}
+  li{margin-bottom:6px;}
+  .legal-nav{padding:22px 0; border-bottom:1px solid var(--line);}
+  .back-link{font-weight:700; font-size:14px; color:var(--forest); text-decoration:none;}
+  .back-link:hover{text-decoration:underline;}
+  .legal-updated{font-size:12.5px; color:#9FB198; margin-bottom:28px;}
+  .legal-company{
+    background:var(--sage); border-radius:14px; padding:18px 22px; margin:24px 0; font-size:13.5px;
+    color:var(--ink-soft); line-height:1.7;
+  }
+  .legal-company strong{color:var(--forest);}
+  .legal-body{padding-bottom:70px;}
+  .legal-foot{border-top:1px solid var(--line); padding:26px 0; font-size:12.5px; color:#9FB198;}
+  .legal-foot a{color:#9FB198;}
+  .legal-nav .wrap{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;}
+  .legal-lang{display:flex; flex-wrap:wrap; gap:6px;}
+  .legal-lang button{padding:5px 12px; border-radius:50px; border:1.5px solid var(--line); background:#fff; font-size:12px; font-weight:700; color:var(--ink-soft); cursor:pointer; font-family:inherit;}
+  .legal-lang button[aria-current="true"]{border-color:var(--forest); color:var(--forest); background:var(--sage);}
+</style>
+</head>
+<body>
+<header class="legal-nav"><div class="wrap">
+  <a class="back-link" href="index.html" data-i18n="legal.back">← Volver a Mushbits</a>
+  <div class="legal-lang" id="legalLang" role="group" aria-label="Cambiar idioma">
+    <button type="button" data-lang="es">ES</button>
+    <button type="button" data-lang="ca">CA</button>
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="pt">PT</button>
+    <button type="button" data-lang="fr">FR</button>
+    <button type="button" data-lang="it">IT</button>
+  </div>
+</div></header>
+<main class="legal-body">
+  <div class="wrap">
+    <h1 data-i18n="legal.h1">Aviso Legal y Política de Privacidad</h1>
+    <p class="legal-updated"><span data-i18n="legal.updated">Última actualización:</span> 29 de agosto de 2026</p>
+
+    <h2 data-i18n="ident.h2">Identificación del responsable de la web</h2>
+    <div class="legal-company">
+      <strong>CARLOMI 25 S.L.</strong><br>
+      C.I.F.: B75628826<br>
+      Domicilio: Camino de la Mazorra S/N, Autol (La Rioja)<br>
+      Teléfono: 622 684 812<br>
+      Email: info@mushbits.com
+    </div>
+    <p data-i18n-html="ident.p1">Las presentes disposiciones regulan el uso del servicio del portal de Internet <a href="https://www.mushbits.com">www.mushbits.com</a>, dominio titularidad de CARLOMI 25 S.L., con C.I.F. B75628826, domicilio en Camino de la Mazorra S/N, de Autol (La Rioja), teléfono 622684812 y correo electrónico info@mushbits.com.</p>
+    <p data-i18n="ident.p2">Esta es una página web que la empresa mencionada pone a disposición de los usuarios de Internet implicando la utilización de este portal y la aceptación por parte del usuario de las condiciones de uso incluidas en este aviso.</p>
+    <p data-i18n="ident.p3">El titular advierte que, tanto los contenidos y servicios de esta página web, como las propias condiciones de utilización, pueden ser modificados sin notificación previa. Además, informa que podrá terminar, suspender o interrumpir, en cualquier momento sin necesidad de previo aviso, el acceso a los contenidos de la página, sin posibilidad por parte del usuario de exigir indemnización alguna.</p>
+    <p data-i18n="ident.p4">En caso de no aceptar las cláusulas establecidas en el presente Aviso Legal, deberá abstenerse de acceder y/o utilizar los servicios y/o contenidos puestos a su disposición en este portal, procediendo a abandonar la misma.</p>
+
+    <h2 data-i18n="ip.h2">Propiedad Intelectual e Industrial</h2>
+    <p data-i18n="ip.p1">Todos los contenidos de este sitio web, abarcando estos los textos, fotografías, gráficos, imágenes, iconos, tecnología, software, links y demás contenidos audiovisuales o sonoros, así como su diseño gráfico y códigos fuente, son propiedad del titular o de terceros, sin que puedan entenderse cedidos al usuario ninguno de los derechos de explotación reconocidos por la normativa vigente en materia de propiedad intelectual sobre los mismos, salvo aquellos que resulten estrictamente necesarios para el uso del portal.</p>
+    <p data-i18n="ip.p2">Las marcas, nombres comerciales o signos distintivos son propiedad del titular o de terceros, sin que pueda entenderse que el acceso al portal atribuya ningún derecho sobre las citadas marcas, nombres comerciales o signos distintivos.</p>
+    <p data-i18n="ip.p3">La titular no garantiza que los contenidos sean precisos o libres de error o que el libre uso de los mismos por el usuario no infrinja los derechos de terceras partes. El buen o mal uso de esta página y de sus contenidos está bajo la responsabilidad del usuario.</p>
+    <p data-i18n="ip.p4">Asimismo, queda prohibida la reproducción, retransmisión, copia, cesión o redifusión, total o parcial, de la información contenida en la página, cualquiera que fuera su finalidad y el medio utilizado para ello, sin autorización previa de la responsable.</p>
+
+    <h2 data-i18n="terms.h2">Condiciones de Uso del Portal</h2>
+    <h3 data-i18n="terms.general.h3">a) General</h3>
+    <p data-i18n="terms.general.p">El usuario queda obligado a no utilizar la página para la realización de actividades contrarias a las leyes, a la moral, al orden público y, en general se obliga a hacer un uso correcto del portal de conformidad con las disposiciones legales y las cláusulas del presente Aviso Legal, respondiendo frente al titular de cualquier daño y perjuicio que se puedan derivar del incumplimiento de dicha obligación.</p>
+    <h3 data-i18n="terms.content.h3">b) Contenidos</h3>
+    <p data-i18n="terms.content.p1">El usuario se obliga a utilizar los contenidos de la presente página de conformidad con el presente Aviso Legal, absteniéndose de reproducir, copiar, distribuir, poner a disposición, comunicar públicamente, transformar o modificar los contenidos salvo en los casos autorizados en la ley o expresamente consentidos por el titular.</p>
+    <p data-i18n="terms.content.p2">El contenido de los servicios ofrecidos y su uso quedan limitados a usuarios mayores de 18 años. Se recuerda a los usuarios mayores de edad, que tengan a su cargo menores, que será de su exclusiva responsabilidad determinar qué servicios y/o contenidos son no apropiados para la edad de estos últimos. En caso de que tenga lugar el acceso y registro por parte de un menor, se presumirá que dicho acceso se ha realizado con autorización previa y expresa de sus padres, tutores o representantes legales, para lo que el titular se reserva el derecho a realizar cuantas verificaciones y comprobaciones considere oportunas a este respecto.</p>
+    <h3 data-i18n="terms.forms.h3">c) Formularios de recogida de datos</h3>
+    <p data-i18n="terms.forms.p">Sin perjuicio de lo dispuesto en la cláusula relativa a la Protección de Datos de Carácter Personal, toda la información que facilite el usuario a través de los formularios del portal deberá ser veraz, garantizado la autenticidad de todos aquellos datos que comunique, siendo el usuario el único responsable de las manifestaciones falsas o inexactas que realice y de los perjuicios que se puedan derivar.</p>
+    <h3 data-i18n="terms.links.h3">d) Introducción de enlaces</h3>
+    <p data-i18n="terms.links.p1">Esta página puede incluir enlaces o links a sitios de terceros. Reiteramos que las páginas pertenecientes a estos terceros no han sido revisadas ni son objeto de controles por parte de la titular de esta web, por lo que no podrá ser considerada responsable de los contenidos de estos sitios web, ni de las medidas que se adopten relativas a su privacidad o al tratamiento de sus datos de carácter personal u otros que pudieran derivarse.</p>
+    <p data-i18n="terms.links.p2">El usuario que quiera introducir enlaces desde páginas de su propiedad deberá obtener el consentimiento expreso y cumplir con las condiciones recogidas a continuación:</p>
+    <p data-i18n="terms.links.p3">El enlace únicamente vinculará con la página principal del portal pero no podrá reproducirla de ninguna forma.</p>
+    <p data-i18n="terms.links.p4">Queda en todo caso prohibido, de acuerdo con la legislación aplicable, establecer marcos de cualquier tipo que permitan la visualización de los contenidos a través de direcciones de Internet distintas a las del portal y, en cualquier caso, cuando se visualicen conjuntamente los contenidos ajenos al portal de forma que:</p>
+    <ul>
+      <li data-i18n="terms.links.li1">Produzca o pueda producir error, confusión o engaño en los usuarios sobre la verdadera procedencia del servicio.</li>
+      <li data-i18n="terms.links.li2">Suponga un acto de comparación o imitación desleal.</li>
+      <li data-i18n="terms.links.li3">Sirva para aprovechar la reputación de la marca y prestigio de la compañía o profesional.</li>
+    </ul>
+    <p data-i18n="terms.links.p5">No obstante, la titular se reserva el derecho de oposición a la activación de enlaces con su sitio web.</p>
+
+    <h2 data-i18n="liability.h2">Exclusión de responsabilidad</h2>
+    <p data-i18n="liability.p1">La titular de este portal actúa exclusivamente como responsable de la página en su condición de prestador de un servicio de información y contenidos, bien sobre sus propios servicios, o bien sobre servicios de terceros con los que ha suscrito acuerdos, no haciéndose responsable de los contenidos que, en contra de las presentes condiciones, los usuarios pudieran enviar o publicar, siendo el usuario el único responsable de la veracidad y licitud de los mismos. Tampoco se responsabiliza de las decisiones tomadas a partir de la información suministrada en el portal, ni de los daños y perjuicios producidos por el usuario o terceros con motivo de actuaciones que tengan como único fundamento la información obtenida en el portal.</p>
+    <p data-i18n="liability.p2">En concreto, el titular tampoco se responsabiliza de:</p>
+    <ul>
+      <li data-i18n="liability.li1">La calidad del servicio, la velocidad de acceso, el correcto funcionamiento ni la disponibilidad ni continuidad de funcionamiento de la página web.</li>
+      <li data-i18n="liability.li2">Los daños que puedan causarse en los equipos del usuario por la utilización de la Página.</li>
+      <li data-i18n="liability.li3">Los casos en que un tercero, quebrantando las medidas de seguridad establecidas, acceda a los mensajes o los utilice para la remisión de virus informáticos.</li>
+      <li data-i18n="liability.li4">Los vicios y defectos de toda clase de los contenidos transmitidos, difundidos, almacenados o puestos a disposición.</li>
+      <li data-i18n="liability.li5">La licitud, fiabilidad y utilidad de los contenidos que los usuarios transmitan con la utilización de la página o de los servicios en ella ofertados, así como tampoco de su veracidad o exactitud.</li>
+    </ul>
+    <p data-i18n="liability.p3">A título enunciativo y con carácter no limitativo, el usuario será responsable de:</p>
+    <ul>
+      <li data-i18n="liability.li6">De los contenidos introducidos por ellos, especialmente de los datos e informaciones introducidos y enviados por medio del portal web.</li>
+      <li data-i18n="liability.li7">De la realización de cualquier tipo de actuación en las páginas de terceros, o actuaciones ilícitas, lesivas de derechos, nocivas y/o perjudiciales.</li>
+    </ul>
+    <p data-i18n="liability.p4">El incumplimiento de cualquiera de las anteriores obligaciones por parte del usuario podrá llevar aparejada la adopción de las medidas oportunas amparadas en Derecho y en el ejercicio de sus derechos u obligaciones por parte de la empresa pudiendo llegar a la eliminación o bloqueo de la cuenta del usuario infractor, sin que medie posibilidad de indemnización alguna por los daños y perjuicios causados.</p>
+
+    <h2 data-i18n="law.h2">Legislación</h2>
+    <p data-i18n="law.p">El presente Aviso Legal se rige en todos y cada uno de sus puntos, y por lo no especificado en los mismos por la ley española vigente.</p>
+
+    <hr style="border:none; border-top:1px solid var(--line); margin:44px 0;">
+
+    <h1 style="font-size:26px; margin-top:0;" data-i18n="privacy.h1">Política de Privacidad y Protección de Datos</h1>
+    <p data-i18n="privacy.p1">De conformidad con el Reglamento (UE) 2016/679, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de los datos personales y la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, el responsable del tratamiento informa que los datos de carácter personal de usuarios recabados a través del portal web, se incorporarán y tratarán en un fichero automatizado de su propiedad que consta en su Registro de Actividades de Tratamiento, y que será gestionado exclusivamente con la finalidad de administrar la relación con los interesados.</p>
+    <p data-i18n="privacy.p2">Al pulsar el botón "enviar" (o equivalente) el usuario consiente el tratamiento de sus datos por parte del titular y declara que la información y los datos que facilita son verdaderos, exactos, completos y actualizados, siendo responsable de cualquier daño o perjuicio que pudiera ocasionarse como consecuencia del incumplimiento de tal obligación. Para que la información facilitada esté siempre actualizada y no contenga errores, el usuario deberá comunicar las modificaciones de sus datos de carácter personal que se vayan produciendo, así como las rectificaciones de datos erróneos en caso de que detecte alguno.</p>
+    <p data-i18n="privacy.p3">El titular se compromete a que los datos de carácter personal solicitados serán los estrictamente necesarios para llevar a cabo el servicio demandado. Igualmente, como responsable del fichero, se obliga a mantener el secreto y la confidencialidad sobre los datos de carácter personal que le sean facilitados, adoptando para ello todas las medidas de seguridad necesarias que eviten su pérdida, modificación sin consentimiento o accesos no autorizados, de acuerdo con la normativa citada.</p>
+    <p data-i18n="privacy.p4">Por otro lado, en base a lo dispuesto en la Ley 34/2002, de 11 de Julio de Servicios de la Sociedad de la Información y de Comercio Electrónico, el titular se compromete a no enviar publicidad a través del correo electrónico sin haber recabado antes la expresa autorización del destinatario.</p>
+    <p data-i18n="privacy.p5">Esta política de privacidad se aplica al tratamiento de datos de los usuarios del sitio web www.mushbits.com.</p>
+    <div class="legal-company">
+      <strong>CARLOMI 25 S.L.</strong><br>
+      C.I.F.: B75628826<br>
+      Domicilio: Camino de la Mazorra S/N, Autol (La Rioja)<br>
+      Teléfono: 622 684 812<br>
+      Email: info@mushbits.com
+    </div>
+
+    <h2 data-i18n="data.h2">Datos recabados</h2>
+    <p data-i18n="data.p">Los datos recabados a través de este portal web y que el responsable del tratamiento podrá utilizar con la finalidad para el cual hayan sido facilitados, son los siguientes:</p>
+    <ul>
+      <li data-i18n="data.li1">Datos de identificación: nombre, email y teléfono.</li>
+    </ul>
+
+    <h2 data-i18n="purpose.h2">Fines y base jurídica del tratamiento</h2>
+    <p data-i18n="purpose.p1">En función del formulario o sección a la que el usuario acceda, y según la información que nos facilite, esta se utilizará para las finalidades descritas a continuación, por lo que acepta expresamente y de forma libre e inequívocamente el tratamiento de sus datos con acuerdo a las siguientes finalidades:</p>
+    <ul>
+      <li data-i18n="purpose.li1">a) Información sobre los productos y servicios ofertados por la empresa.</li>
+      <li data-i18n="purpose.li2">b) Mantenimiento del contacto con los clientes o terceros a través del apartado "Contacto".</li>
+    </ul>
+    <p data-i18n="purpose.p2">El responsable del tratamiento cuando proyecte tratamiento ulterior de datos personales para un fin que no sea aquel para el que se recogieron, proporcionará al interesado, con anterioridad a dicho tratamiento ulterior, información sobre el nuevo fin con el que se tratarán sus datos personales y cualquier afirmación pertinente, solicitando su consentimiento para ello.</p>
+    <p data-i18n="purpose.p3">Además, cuando el responsable del tratamiento obtenga datos personales por vías distintas a la concesión por parte del interesado, se le informará del origen de los mismos, del tipo de datos de que se trate, así como de la fuente de la que procedan.</p>
+
+    <h2 data-i18n="third.h2">Datos de terceros</h2>
+    <p data-i18n="third.p">En el supuesto de que el usuario facilite datos de carácter personal de terceras personas, declara haber informado a dichas personas con carácter previo, del contenido de los datos facilitados, de la procedencia de los mismos, de la existencia y finalidad del fichero donde se contienen sus datos, de los destinatarios de dicha información, de la posibilidad de ejercitar los derechos de acceso, rectificación, cancelación, oposición limitación y portabilidad, así como de los datos identificativos de la titular de este portal web. En este sentido, es de su exclusiva responsabilidad informar de tal circunstancia a los terceros cuyos datos nos va a ceder, no asumiendo la responsable del tratamiento ninguna responsabilidad por el incumplimiento de este precepto por parte del usuario.</p>
+
+    <h2 data-i18n="recipients.h2">Destinatarios</h2>
+    <p data-i18n="recipients.p">Los datos personales de los interesados se comunicarán a los destinatarios que se indican a continuación:</p>
+    <ul>
+      <li data-i18n="recipients.li1">a) A los encargados del tratamiento que les corresponda llevar a cabo ciertas prestaciones de servicios tales como servicios informáticos y asesoramiento integral.</li>
+      <li data-i18n="recipients.li2">b) A las autoridades y organismos competentes, en la medida necesaria para el cumplimiento de obligaciones legales. Dichos organismos son o pueden ser la Administración tributaria, la Seguridad Social, bancos y entidades financieras y cuerpos y fuerzas de seguridad del estado.</li>
+    </ul>
+
+    <h2 data-i18n="rights.h2">Derechos</h2>
+    <p data-i18n="rights.p1">Así mismo se informa al usuario que en cualquier momento puede ejercitar los derechos de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición reconocidos en la normativa, notificándolo al titular cuyos datos encabezan el presente documento.</p>
+    <ul>
+      <li data-i18n-html="rights.li_a"><strong>a) Derecho de acceso</strong> (art. 15 R.G.P.D. y art. 13 L.O.P.D.G.D.D.): derecho a obtener la información sobre el tratamiento de sus datos personales, la finalidad y el origen.</li>
+      <li data-i18n-html="rights.li_b"><strong>b) Derecho de rectificación</strong> (art. 16 R.G.P.D. y art. 14 L.O.P.D.G.D.D.): derecho a solicitar la modificación de sus datos personales porque sean incorrectos o incompletos.</li>
+      <li data-i18n-html="rights.li_c"><strong>c) Derecho de supresión, cancelación u olvido</strong> (art. 17 R.G.P.D. y art. 15 L.O.P.D.G.D.D.): derecho de solicitar la eliminación definitiva de los datos personales que resulten excesivos o inadecuados. En concreto, el usuario podrá revocar el consentimiento prestado para el envío de comunicaciones comerciales enviando un correo electrónico a la dirección del responsable arriba detallada indicando Baja Suscripción.</li>
+      <li data-i18n-html="rights.li_d"><strong>d) Derecho a la limitación</strong> (art. 18 R.G.P.D. y art. 16 L.O.P.D.G.D.D.): derecho a que los datos sean marcados de tal manera que se evite por parte del responsable un tratamiento en un futuro. Puede darse una limitación en impugnación de exactitud de datos, tratamientos ilícitos en los que el interesado se opone a la supresión o cuando los datos ya no sean necesarios para la finalidad del tratamiento, pero el interesado los necesita para la formulación, el ejercicio o la defensa de reclamaciones.</li>
+      <li data-i18n-html="rights.li_e"><strong>e) Derecho de portabilidad</strong> (art. 20 R.G.P.D. y art. 17 L.O.P.D.G.D.D.): derecho a que quien trate sus datos personales se los ceda o los transfiera a otra empresa o profesional que éste les indique en un formato estructurado, inteligible y automatizado. Si se solicita una copia de los datos, el requisito es que el responsable del tratamiento trate los datos de manera automatizada en un "formato estructurado y comúnmente utilizado". Si se solicita la transferencia de los datos a otro responsable, los requisitos son: que los datos sean tratados automatizadamente por el responsable, que los datos se hayan suministrado por la persona interesada o que el tratamiento se fundamente en el consentimiento o en un contrato.</li>
+      <li data-i18n-html="rights.li_f"><strong>f) Derecho de oposición</strong> (art. 21 R.G.P.D. y art. 18 L.O.P.D.G.D.D.): derecho a solicitar que no se haga uso del tratamiento de sus datos personales o que cese en el mismo en los supuestos de prospección comercial.</li>
+      <li data-i18n-html="rights.li_g"><strong>g) No ser objeto de decisiones individualizadas automatizadas</strong> (art. 22 R.G.P.D. y art. 18 L.O.P.D.G.D.D.): derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles, que produzca efectos jurídicos en él o le afecte significativamente de modo similar.</li>
+    </ul>
+    <p data-i18n="rights.p2">Plazo para ejercitar dichos derechos: un mes o tres meses en casos más complejos, pero informando dentro del primer mes de las razones para dicho retraso.</p>
+    <p data-i18n="rights.p3">Además de todos estos derechos, el interesado tiene derecho a presentar una reclamación ante la Autoridad de control de cualquier Estado de la Unión Europea, si considera que el tratamiento de sus datos personales no se ajusta a lo dispuesto en el R.G.P.D. o en la L.O.P.D.G.D.D.</p>
+
+    <h2 data-i18n="retention.h2">Plazos de conservación</h2>
+    <p data-i18n="retention.p1">Los datos personales se conservarán como norma general hasta la finalización de la relación entre el responsable del tratamiento y el interesado, salvo que éste solicite con anterioridad la supresión de los mismos.</p>
+    <p data-i18n="retention.p2">Una vez concluida la relación, en la medida en que los datos personales de los interesados sean relevantes a efectos de la responsabilidad de la empresa frente a los encargados de tratamiento, esos datos se conservarán, debidamente bloqueados, a disposición de las autoridades judiciales o las administraciones públicas competentes, para la exigencia de las responsabilidades derivadas del tratamiento por el plazo de prescripción.</p>
+
+    <h2 data-i18n="security.h2">Medidas de seguridad</h2>
+    <p data-i18n="security.p">El responsable del tratamiento ha adoptado todas las medidas técnicas y de organización necesaria para garantizar la seguridad e integridad de los datos de carácter personal que trate, así como para evitar su pérdida, alteración y/o acceso por parte de terceros no autorizados. No obstante lo anterior, el usuario reconoce y acepta que las medidas de seguridad en Internet no son inexpugnables.</p>
+
+    <h2 data-i18n="transfers.h2">Transferencias a terceros países</h2>
+    <p data-i18n="transfers.p">No existen transferencias internacionales fuera de la Unión Europea.</p>
+
+  </div>
+</main>
+<footer class="legal-foot"><div class="wrap">
+  <p>© 2026 Mushbits — CARLOMI 25 S.L. · <a href="aviso-legal.html" data-i18n="footer.legalNotice">Aviso legal y privacidad</a> · <a href="politica-cookies.html" data-i18n="footer.cookiesPolicy">Política de cookies</a> · <a href="terminos-condiciones.html" data-i18n="footer.termsConditions">Términos y condiciones</a></p>
+</div></footer>
+<script>
+  const translations = { 
+ca: {
+"legal.back": "← Tornar a Mushbits",
+"legal.updated": "Última actualització:",
+"legal.h1": "Avís Legal i Política de Privacitat",
+"ident.h2": "Identificació del responsable del web",
+"ident.p1": "Aquestes disposicions regulen l'ús del servei del portal d'Internet <a href=\"https://www.mushbits.com\">www.mushbits.com</a>, domini titularitat de CARLOMI 25 S.L., amb C.I.F. B75628826, domicili a Camino de la Mazorra S/N, d'Autol (La Rioja), telèfon 622684812 i correu electrònic info@mushbits.com.",
+"ident.p2": "Aquesta és una pàgina web que l'empresa esmentada posa a disposició dels usuaris d'Internet, i la utilització d'aquest portal implica l'acceptació per part de l'usuari de les condicions d'ús incloses en aquest avís.",
+"ident.p3": "El titular adverteix que, tant els continguts i serveis d'aquesta pàgina web, com les pròpies condicions d'utilització, poden ser modificats sense notificació prèvia. A més, informa que podrà finalitzar, suspendre o interrompre, en qualsevol moment sense necessitat de previ avís, l'accés als continguts de la pàgina, sense possibilitat per part de l'usuari d'exigir cap indemnització.",
+"ident.p4": "En cas de no acceptar les clàusules establertes en el present Avís Legal, haurà d'abstenir-se d'accedir i/o utilitzar els serveis i/o continguts posats a la seva disposició en aquest portal, procedint a abandonar-lo.",
+"ip.h2": "Propietat Intel·lectual i Industrial",
+"ip.p1": "Tots els continguts d'aquest lloc web, incloent-hi textos, fotografies, gràfics, imatges, icones, tecnologia, software, enllaços i la resta de continguts audiovisuals o sonors, així com el seu disseny gràfic i codis font, són propietat del titular o de tercers, sense que es puguin entendre cedits a l'usuari cap dels drets d'explotació reconeguts per la normativa vigent en matèria de propietat intel·lectual sobre els mateixos, excepte aquells que resultin estrictament necessaris per a l'ús del portal.",
+"ip.p2": "Les marques, noms comercials o signes distintius són propietat del titular o de tercers, sense que es pugui entendre que l'accés al portal atribueixi cap dret sobre les esmentades marques, noms comercials o signes distintius.",
+"ip.p3": "La titular no garanteix que els continguts siguin precisos o lliures d'error ni que el lliure ús dels mateixos per part de l'usuari no infringeixi els drets de terceres parts. El bon o mal ús d'aquesta pàgina i dels seus continguts és responsabilitat de l'usuari.",
+"ip.p4": "Així mateix, queda prohibida la reproducció, retransmissió, còpia, cessió o redifusió, total o parcial, de la informació continguda a la pàgina, sigui quina sigui la seva finalitat i el mitjà utilitzat per a això, sense autorització prèvia de la responsable.",
+"terms.h2": "Condicions d'Ús del Portal",
+"terms.general.h3": "a) General",
+"terms.general.p": "L'usuari queda obligat a no utilitzar la pàgina per a la realització d'activitats contràries a les lleis, a la moral, a l'ordre públic i, en general, es compromet a fer un ús correcte del portal de conformitat amb les disposicions legals i les clàusules del present Avís Legal, responent davant el titular de qualsevol dany i perjudici que es puguin derivar de l'incompliment d'aquesta obligació.",
+"terms.content.h3": "b) Continguts",
+"terms.content.p1": "L'usuari es compromet a utilitzar els continguts de la present pàgina de conformitat amb el present Avís Legal, abstenint-se de reproduir, copiar, distribuir, posar a disposició, comunicar públicament, transformar o modificar els continguts, excepte en els casos autoritzats per la llei o expressament consentits pel titular.",
+"terms.content.p2": "El contingut dels serveis oferts i el seu ús queden limitats a usuaris més grans de 18 anys. Es recorda als usuaris majors d'edat que tinguin a càrrec menors, que serà de la seva exclusiva responsabilitat determinar quins serveis i/o continguts no són apropiats per a l'edat d'aquests últims. En cas que tingui lloc l'accés i registre per part d'un menor, es presumirà que aquest accés s'ha realitzat amb autorització prèvia i expressa dels seus pares, tutors o representants legals, per a la qual cosa el titular es reserva el dret a realitzar totes les verificacions i comprovacions que consideri oportunes a aquest respecte.",
+"terms.forms.h3": "c) Formularis de recollida de dades",
+"terms.forms.p": "Sense perjudici del que es disposa a la clàusula relativa a la Protecció de Dades de Caràcter Personal, tota la informació que faciliti l'usuari a través dels formularis del portal haurà de ser veraç, garantint l'autenticitat de totes les dades que comuniqui, sent l'usuari l'únic responsable de les manifestacions falses o inexactes que faci i dels perjudicis que se'n puguin derivar.",
+"terms.links.h3": "d) Introducció d'enllaços",
+"terms.links.p1": "Aquesta pàgina pot incloure enllaços a llocs de tercers. Reiterem que les pàgines pertanyents a aquests tercers no han estat revisades ni són objecte de controls per part de la titular d'aquest web, per la qual cosa no podrà ser considerada responsable dels continguts d'aquests llocs web, ni de les mesures que s'adoptin relatives a la seva privacitat o al tractament de les seves dades de caràcter personal o altres que se'n puguin derivar.",
+"terms.links.p2": "L'usuari que vulgui introduir enllaços des de pàgines de la seva propietat haurà d'obtenir el consentiment exprés i complir amb les condicions recollides a continuació:",
+"terms.links.p3": "L'enllaç únicament vincularà amb la pàgina principal del portal però no podrà reproduir-la de cap forma.",
+"terms.links.p4": "Queda en tot cas prohibit, d'acord amb la legislació aplicable, establir marcs de qualsevol tipus que permetin la visualització dels continguts a través d'adreces d'Internet diferents a les del portal i, en qualsevol cas, quan es visualitzin conjuntament els continguts aliens al portal de manera que:",
+"terms.links.li1": "Produeixi o pugui produir error, confusió o engany als usuaris sobre la veritable procedència del servei.",
+"terms.links.li2": "Suposi un acte de comparació o imitació deslleial.",
+"terms.links.li3": "Serveixi per aprofitar la reputació de la marca i el prestigi de la companyia o professional.",
+"terms.links.p5": "No obstant això, la titular es reserva el dret d'oposició a l'activació d'enllaços amb el seu lloc web.",
+"liability.h2": "Exclusió de responsabilitat",
+"liability.p1": "La titular d'aquest portal actua exclusivament com a responsable de la pàgina en la seva condició de prestadora d'un servei d'informació i continguts, bé sobre els seus propis serveis, o bé sobre serveis de tercers amb els quals ha subscrit acords, no fent-se responsable dels continguts que, en contra de les presents condicions, els usuaris poguessin enviar o publicar, sent l'usuari l'únic responsable de la veracitat i licitud dels mateixos. Tampoc es responsabilitza de les decisions preses a partir de la informació subministrada al portal, ni dels danys i perjudicis produïts per l'usuari o tercers amb motiu d'actuacions que tinguin com a únic fonament la informació obtinguda al portal.",
+"liability.p2": "En concret, el titular tampoc es responsabilitza de:",
+"liability.li1": "La qualitat del servei, la velocitat d'accés, el correcte funcionament ni la disponibilitat ni continuïtat de funcionament de la pàgina web.",
+"liability.li2": "Els danys que es puguin causar als equips de l'usuari per la utilització de la Pàgina.",
+"liability.li3": "Els casos en què un tercer, trencant les mesures de seguretat establertes, accedeixi als missatges o els utilitzi per a la tramesa de virus informàtics.",
+"liability.li4": "Els vicis i defectes de tota classe dels continguts transmesos, difosos, emmagatzemats o posats a disposició.",
+"liability.li5": "La licitud, fiabilitat i utilitat dels continguts que els usuaris transmetin amb la utilització de la pàgina o dels serveis que s'hi ofereixen, així com tampoc de la seva veracitat o exactitud.",
+"liability.p3": "A títol enunciatiu i amb caràcter no limitatiu, l'usuari serà responsable de:",
+"liability.li6": "Dels continguts introduïts per ells, especialment de les dades i informacions introduïdes i enviades per mitjà del portal web.",
+"liability.li7": "De la realització de qualsevol tipus d'actuació a les pàgines de tercers, o actuacions il·lícites, lesives de drets, nocives i/o perjudicials.",
+"liability.p4": "L'incompliment de qualsevol de les anteriors obligacions per part de l'usuari podrà comportar l'adopció de les mesures oportunes emparades en Dret i en l'exercici dels seus drets o obligacions per part de l'empresa, podent arribar a l'eliminació o bloqueig del compte de l'usuari infractor, sense que hi hagi possibilitat de cap indemnització pels danys i perjudicis causats.",
+"law.h2": "Legislació",
+"law.p": "El present Avís Legal es regeix en tots i cadascun dels seus punts, i pel que no s'hi especifiqui, per la llei espanyola vigent.",
+"privacy.h1": "Política de Privacitat i Protecció de Dades",
+"privacy.p1": "De conformitat amb el Reglament (UE) 2016/679, de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de les dades personals i la Llei Orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals, el responsable del tractament informa que les dades de caràcter personal dels usuaris recollides a través del portal web s'incorporaran i tractaran en un fitxer automatitzat de la seva propietat que consta en el seu Registre d'Activitats de Tractament, i que serà gestionat exclusivament amb la finalitat d'administrar la relació amb els interessats.",
+"privacy.p2": "En prémer el botó \"enviar\" (o equivalent) l'usuari consent el tractament de les seves dades per part del titular i declara que la informació i les dades que facilita són vertaderes, exactes, completes i actualitzades, sent responsable de qualsevol dany o perjudici que es pogués ocasionar com a conseqüència de l'incompliment d'aquesta obligació. Perquè la informació facilitada estigui sempre actualitzada i no contingui errors, l'usuari haurà de comunicar les modificacions de les seves dades de caràcter personal que es vagin produint, així com les rectificacions de dades errònies en cas que en detecti alguna.",
+"privacy.p3": "El titular es compromet al fet que les dades de caràcter personal sol·licitades seran les estrictament necessàries per dur a terme el servei demanat. Igualment, com a responsable del fitxer, es compromet a mantenir el secret i la confidencialitat sobre les dades de caràcter personal que li siguin facilitades, adoptant per a això totes les mesures de seguretat necessàries que n'evitin la pèrdua, modificació sense consentiment o accessos no autoritzats, d'acord amb la normativa esmentada.",
+"privacy.p4": "D'altra banda, sobre la base del que es disposa a la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic, el titular es compromet a no enviar publicitat a través del correu electrònic sense haver recaptat prèviament l'expressa autorització del destinatari.",
+"privacy.p5": "Aquesta política de privacitat s'aplica al tractament de dades dels usuaris del lloc web www.mushbits.com.",
+"data.h2": "Dades recollides",
+"data.p": "Les dades recollides a través d'aquest portal web, que el responsable del tractament podrà utilitzar amb la finalitat per a la qual hagin estat facilitades, són les següents:",
+"data.li1": "Dades d'identificació: nom, email i telèfon.",
+"purpose.h2": "Finalitats i base jurídica del tractament",
+"purpose.p1": "En funció del formulari o secció a què accedeixi l'usuari, i segons la informació que ens faciliti, aquesta s'utilitzarà per a les finalitats descrites a continuació, per la qual cosa accepta expressament i de forma lliure i inequívoca el tractament de les seves dades d'acord amb les finalitats següents:",
+"purpose.li1": "a) Informació sobre els productes i serveis oferts per l'empresa.",
+"purpose.li2": "b) Manteniment del contacte amb els clients o tercers a través de l'apartat \"Contacte\".",
+"purpose.p2": "El responsable del tractament, quan projecti un tractament ulterior de dades personals per a una finalitat diferent d'aquella per a la qual es van recollir, proporcionarà a l'interessat, amb anterioritat a aquest tractament ulterior, informació sobre la nova finalitat amb què es tractaran les seves dades personals i qualsevol afirmació pertinent, sol·licitant-ne el consentiment.",
+"purpose.p3": "A més, quan el responsable del tractament obtingui dades personals per vies diferents de la concessió per part de l'interessat, se l'informarà de l'origen d'aquestes, del tipus de dades de què es tracti, així com de la font de la qual procedeixin.",
+"third.h2": "Dades de tercers",
+"third.p": "En el supòsit que l'usuari faciliti dades de caràcter personal de terceres persones, declara haver informat prèviament aquestes persones del contingut de les dades facilitades, de la procedència d'aquestes, de l'existència i finalitat del fitxer on es contenen les seves dades, dels destinataris d'aquesta informació, de la possibilitat d'exercir els drets d'accés, rectificació, cancel·lació, oposició, limitació i portabilitat, així com de les dades identificatives de la titular d'aquest portal web. En aquest sentit, és de la seva exclusiva responsabilitat informar d'aquesta circumstància els tercers les dades dels quals ens cedirà, no assumint la responsable del tractament cap responsabilitat per l'incompliment d'aquest precepte per part de l'usuari.",
+"recipients.h2": "Destinataris",
+"recipients.p": "Les dades personals dels interessats es comunicaran als destinataris que s'indiquen a continuació:",
+"recipients.li1": "a) Als encarregats del tractament a qui correspongui dur a terme certes prestacions de serveis tals com serveis informàtics i assessorament integral.",
+"recipients.li2": "b) A les autoritats i organismes competents, en la mesura necessària per al compliment d'obligacions legals. Aquests organismes són o poden ser l'Administració tributària, la Seguretat Social, bancs i entitats financeres i cossos i forces de seguretat de l'estat.",
+"rights.h2": "Drets",
+"rights.p1": "Així mateix s'informa l'usuari que en qualsevol moment pot exercir els drets d'accés, rectificació, supressió, limitació del tractament, portabilitat i oposició reconeguts a la normativa, notificant-ho al titular les dades del qual encapçalen el present document.",
+"rights.li_a": "<strong>a) Dret d'accés</strong> (art. 15 R.G.P.D. i art. 13 L.O.P.D.G.D.D.): dret a obtenir la informació sobre el tractament de les seves dades personals, la finalitat i l'origen.",
+"rights.li_b": "<strong>b) Dret de rectificació</strong> (art. 16 R.G.P.D. i art. 14 L.O.P.D.G.D.D.): dret a sol·licitar la modificació de les seves dades personals perquè siguin incorrectes o incompletes.",
+"rights.li_c": "<strong>c) Dret de supressió, cancel·lació o oblit</strong> (art. 17 R.G.P.D. i art. 15 L.O.P.D.G.D.D.): dret a sol·licitar l'eliminació definitiva de les dades personals que resultin excessives o inadequades. En concret, l'usuari podrà revocar el consentiment prestat per a l'enviament de comunicacions comercials enviant un correu electrònic a l'adreça del responsable detallada més amunt indicant Baixa Subscripció.",
+"rights.li_d": "<strong>d) Dret a la limitació</strong> (art. 18 R.G.P.D. i art. 16 L.O.P.D.G.D.D.): dret al fet que les dades siguin marcades de tal manera que s'eviti per part del responsable un tractament en el futur. Pot haver-hi una limitació en impugnació d'exactitud de dades, tractaments il·lícits en què l'interessat s'oposa a la supressió o quan les dades ja no siguin necessàries per a la finalitat del tractament, però l'interessat les necessiti per a la formulació, l'exercici o la defensa de reclamacions.",
+"rights.li_e": "<strong>e) Dret de portabilitat</strong> (art. 20 R.G.P.D. i art. 17 L.O.P.D.G.D.D.): dret al fet que qui tracti les seves dades personals les cedeixi o les transfereixi a una altra empresa o professional que aquest li indiqui en un format estructurat, intel·ligible i automatitzat. Si se sol·licita una còpia de les dades, el requisit és que el responsable del tractament tracti les dades de manera automatitzada en un \"format estructurat i d'ús comú\". Si se sol·licita la transferència de les dades a un altre responsable, els requisits són: que les dades siguin tractades automatitzadament pel responsable, que les dades hagin estat subministrades per la persona interessada o que el tractament es fonamenti en el consentiment o en un contracte.",
+"rights.li_f": "<strong>f) Dret d'oposició</strong> (art. 21 R.G.P.D. i art. 18 L.O.P.D.G.D.D.): dret a sol·licitar que no es faci ús del tractament de les seves dades personals o que cessi en aquest en els supòsits de prospecció comercial.",
+"rights.li_g": "<strong>g) No ser objecte de decisions individualitzades automatitzades</strong> (art. 22 R.G.P.D. i art. 18 L.O.P.D.G.D.D.): dret a no ser objecte d'una decisió basada únicament en el tractament automatitzat, inclosa l'elaboració de perfils, que produeixi efectes jurídics en ell o l'afecti significativament de manera similar.",
+"rights.p2": "Termini per exercir aquests drets: un mes o tres mesos en casos més complexos, però informant dins del primer mes de les raons d'aquest retard.",
+"rights.p3": "A més de tots aquests drets, l'interessat té dret a presentar una reclamació davant l'Autoritat de control de qualsevol Estat de la Unió Europea, si considera que el tractament de les seves dades personals no s'ajusta al que disposa el R.G.P.D. o la L.O.P.D.G.D.D.",
+"retention.h2": "Terminis de conservació",
+"retention.p1": "Les dades personals es conservaran, com a norma general, fins a la finalització de la relació entre el responsable del tractament i l'interessat, llevat que aquest sol·liciti amb anterioritat la supressió de les mateixes.",
+"retention.p2": "Un cop conclosa la relació, en la mesura que les dades personals dels interessats siguin rellevants a efectes de la responsabilitat de l'empresa davant els encarregats de tractament, aquestes dades es conservaran, degudament bloquejades, a disposició de les autoritats judicials o les administracions públiques competents, per a l'exigència de les responsabilitats derivades del tractament pel termini de prescripció.",
+"security.h2": "Mesures de seguretat",
+"security.p": "El responsable del tractament ha adoptat totes les mesures tècniques i d'organització necessàries per garantir la seguretat i integritat de les dades de caràcter personal que tracti, així com per evitar-ne la pèrdua, alteració i/o accés per part de tercers no autoritzats. No obstant l'anterior, l'usuari reconeix i accepta que les mesures de seguretat a Internet no són inexpugnables.",
+"transfers.h2": "Transferències a tercers països",
+"transfers.p": "No existeixen transferències internacionals fora de la Unió Europea.",
+"footer.legalNotice": "Avís legal i privacitat",
+"footer.cookiesPolicy": "Política de cookies",
+"footer.termsConditions": "Termes i condicions"
+},
+en: {
+"legal.back": "← Back to Mushbits",
+"legal.updated": "Last updated:",
+"legal.h1": "Legal Notice and Privacy Policy",
+"ident.h2": "Identification of the website owner",
+"ident.p1": "These provisions govern the use of the Internet portal service <a href=\"https://www.mushbits.com\">www.mushbits.com</a>, a domain owned by CARLOMI 25 S.L., with Tax ID B75628826, registered address at Camino de la Mazorra S/N, Autol (La Rioja), phone 622684812 and email info@mushbits.com.",
+"ident.p2": "This is a website that the aforementioned company makes available to Internet users, and using this portal implies the user's acceptance of the terms of use included in this notice.",
+"ident.p3": "The owner warns that both the content and services of this website, and the terms of use themselves, may be modified without prior notice. It also states that it may end, suspend or interrupt access to the page's content at any time without prior notice, with no possibility for the user to claim any compensation.",
+"ident.p4": "If you do not accept the clauses set out in this Legal Notice, you must refrain from accessing and/or using the services and/or content made available on this portal, and should leave it.",
+"ip.h2": "Intellectual and Industrial Property",
+"ip.p1": "All the content on this website, including text, photographs, graphics, images, icons, technology, software, links and other audiovisual or sound content, as well as its graphic design and source code, is the property of the owner or third parties, and no exploitation rights recognised under current intellectual property regulations are deemed transferred to the user, except those strictly necessary for use of the portal.",
+"ip.p2": "Trademarks, trade names or distinctive signs are the property of the owner or third parties, and access to the portal does not grant any rights over the aforementioned trademarks, trade names or distinctive signs.",
+"ip.p3": "The owner does not guarantee that the content is accurate or error-free, or that the user's free use of it does not infringe the rights of third parties. Proper or improper use of this page and its content is the user's responsibility.",
+"ip.p4": "Likewise, reproduction, retransmission, copying, assignment or redistribution, in whole or in part, of the information contained on the page is prohibited, regardless of purpose or the means used, without the owner's prior authorisation.",
+"terms.h2": "Terms of Use of the Portal",
+"terms.general.h3": "a) General",
+"terms.general.p": "The user agrees not to use the page to carry out activities contrary to the law, morality or public order and, in general, agrees to make correct use of the portal in accordance with legal provisions and the clauses of this Legal Notice, being liable to the owner for any damage or loss arising from failure to comply with this obligation.",
+"terms.content.h3": "b) Content",
+"terms.content.p1": "The user agrees to use the content of this page in accordance with this Legal Notice, refraining from reproducing, copying, distributing, making available, publicly communicating, transforming or modifying the content, except in cases authorised by law or expressly consented to by the owner.",
+"terms.content.p2": "The content of the services offered and their use are restricted to users over 18 years of age. Adult users responsible for minors are reminded that it is their sole responsibility to determine which services and/or content are not appropriate for the minors' age. Should a minor access and register, it will be presumed that such access was carried out with the prior, express authorisation of their parents, guardians or legal representatives, and the owner reserves the right to carry out any verifications it deems appropriate in this regard.",
+"terms.forms.h3": "c) Data collection forms",
+"terms.forms.p": "Without prejudice to the clause on the Protection of Personal Data, all information provided by the user through the portal's forms must be truthful, guaranteeing the authenticity of any data communicated, with the user being solely responsible for any false or inaccurate statements made and any resulting damages.",
+"terms.links.h3": "d) Inclusion of links",
+"terms.links.p1": "This page may include links to third-party sites. We reiterate that pages belonging to such third parties have not been reviewed or checked by the owner of this website, and it therefore cannot be held responsible for the content of those websites, nor for any measures adopted regarding their privacy or the processing of personal data or anything else that may arise from them.",
+"terms.links.p2": "Users who wish to include links from pages they own must obtain express consent and comply with the conditions set out below:",
+"terms.links.p3": "The link may only point to the portal's home page and may not reproduce it in any way.",
+"terms.links.p4": "In any case, and in accordance with applicable law, it is prohibited to establish any kind of framing that allows the content to be viewed through Internet addresses other than those of the portal, and, in any case, when third-party content is displayed together with the portal's content in such a way that it:",
+"terms.links.li1": "Causes or may cause error, confusion or deception among users regarding the true origin of the service.",
+"terms.links.li2": "Constitutes an act of unfair comparison or imitation.",
+"terms.links.li3": "Serves to take advantage of the reputation of the brand and prestige of the company or professional.",
+"terms.links.p5": "Notwithstanding the above, the owner reserves the right to object to the activation of links to its website.",
+"liability.h2": "Disclaimer of liability",
+"liability.p1": "The owner of this portal acts exclusively as the party responsible for the page in its capacity as a provider of an information and content service, whether regarding its own services or those of third parties with which it has agreements, and is not liable for content that, contrary to these terms, users may send or publish, with the user being solely responsible for its truthfulness and lawfulness. Nor is it liable for decisions made based on information provided on the portal, or for damages caused to the user or third parties arising from actions based solely on information obtained on the portal.",
+"liability.p2": "Specifically, the owner is also not liable for:",
+"liability.li1": "The quality of the service, access speed, correct functioning, or the availability or continuity of operation of the website.",
+"liability.li2": "Damage that may be caused to the user's equipment through use of the Page.",
+"liability.li3": "Cases in which a third party, breaching established security measures, accesses messages or uses them to send computer viruses.",
+"liability.li4": "Flaws and defects of any kind in content transmitted, disseminated, stored or made available.",
+"liability.li5": "The lawfulness, reliability and usefulness of content that users transmit through use of the page or the services offered on it, as well as its truthfulness or accuracy.",
+"liability.p3": "By way of example and without limitation, the user shall be liable for:",
+"liability.li6": "Content they introduce, especially data and information entered and sent via the web portal.",
+"liability.li7": "Carrying out any kind of action on third-party pages, or unlawful, rights-infringing, harmful and/or damaging actions.",
+"liability.p4": "Failure by the user to comply with any of the above obligations may lead to the company adopting appropriate measures permitted by law and exercising its rights or obligations, which may include deleting or blocking the offending user's account, with no possibility of any compensation for the damages caused.",
+"law.h2": "Governing law",
+"law.p": "This Legal Notice is governed in every respect, and in anything not specified herein, by current Spanish law.",
+"privacy.h1": "Privacy Policy and Data Protection",
+"privacy.p1": "In accordance with Regulation (EU) 2016/679 of 27 April 2016 on the protection of natural persons with regard to the processing of personal data, and Spanish Organic Law 3/2018 of 5 December on Personal Data Protection and guarantee of digital rights, the data controller informs you that users' personal data collected through the website will be incorporated into and processed in an automated file it owns, recorded in its Register of Processing Activities, and will be managed solely for the purpose of administering the relationship with data subjects.",
+"privacy.p2": "By clicking the \"submit\" button (or equivalent), the user consents to the processing of their data by the owner and declares that the information and data provided are true, accurate, complete and up to date, being liable for any damage or loss that may arise from failure to comply with this obligation. To keep the information provided up to date and error-free, the user must notify any changes to their personal data as they occur, as well as corrections to any erroneous data they detect.",
+"privacy.p3": "The owner undertakes that the personal data requested will be strictly necessary to carry out the requested service. Likewise, as the party responsible for the file, it undertakes to maintain secrecy and confidentiality regarding the personal data provided to it, adopting all necessary security measures to prevent its loss, unauthorised modification or unauthorised access, in accordance with the aforementioned regulations.",
+"privacy.p4": "Furthermore, pursuant to Law 34/2002 of 11 July on Information Society Services and Electronic Commerce, the owner undertakes not to send advertising by email without first obtaining the recipient's express authorisation.",
+"privacy.p5": "This privacy policy applies to the processing of data of users of the website www.mushbits.com.",
+"data.h2": "Data collected",
+"data.p": "The data collected through this website, which the data controller may use for the purpose for which it was provided, is as follows:",
+"data.li1": "Identification data: name, email and phone number.",
+"purpose.h2": "Purposes and legal basis for processing",
+"purpose.p1": "Depending on the form or section accessed by the user, and based on the information provided, it will be used for the purposes described below, for which the user expressly, freely and unequivocally accepts the processing of their data in accordance with the following purposes:",
+"purpose.li1": "a) Information about the products and services offered by the company.",
+"purpose.li2": "b) Maintaining contact with customers or third parties through the \"Contact\" section.",
+"purpose.p2": "When the data controller plans further processing of personal data for a purpose other than that for which it was collected, it will provide the data subject, prior to such further processing, with information on the new purpose for which their personal data will be processed and any relevant statement, and will request their consent.",
+"purpose.p3": "In addition, when the data controller obtains personal data by means other than from the data subject directly, the data subject will be informed of its origin, the type of data involved, and the source from which it comes.",
+"third.h2": "Third-party data",
+"third.p": "If the user provides personal data belonging to third parties, they declare that they have previously informed those persons of the content of the data provided, its origin, the existence and purpose of the file in which their data is held, the recipients of that information, the possibility of exercising the rights of access, rectification, erasure, objection, restriction and portability, as well as the identifying details of the owner of this website. In this regard, it is the user's sole responsibility to inform third parties whose data they provide to us of this circumstance, and the data controller assumes no liability for the user's failure to comply with this requirement.",
+"recipients.h2": "Recipients",
+"recipients.p": "Data subjects' personal data will be shared with the following recipients:",
+"recipients.li1": "a) Data processors responsible for carrying out certain service provisions, such as IT services and comprehensive advisory services.",
+"recipients.li2": "b) Competent authorities and bodies, to the extent necessary to comply with legal obligations. These bodies are or may include the tax authorities, Social Security, banks and financial institutions, and state security forces and bodies.",
+"rights.h2": "Rights",
+"rights.p1": "Users are also informed that they may exercise the rights of access, rectification, erasure, restriction of processing, portability and objection recognised under the applicable regulations at any time, by notifying the owner identified at the top of this document.",
+"rights.li_a": "<strong>a) Right of access</strong> (Art. 15 GDPR and Art. 13 LOPDGDD): the right to obtain information about the processing of your personal data, its purpose and origin.",
+"rights.li_b": "<strong>b) Right to rectification</strong> (Art. 16 GDPR and Art. 14 LOPDGDD): the right to request correction of your personal data if it is inaccurate or incomplete.",
+"rights.li_c": "<strong>c) Right to erasure</strong> (Art. 17 GDPR and Art. 15 LOPDGDD): the right to request the permanent deletion of personal data that is excessive or inappropriate. Specifically, the user may revoke consent given for sending commercial communications by sending an email to the data controller's address detailed above, indicating \"Unsubscribe\".",
+"rights.li_d": "<strong>d) Right to restriction</strong> (Art. 18 GDPR and Art. 16 LOPDGDD): the right for your data to be flagged so that the controller avoids processing it in the future. This may apply when challenging the accuracy of data, in cases of unlawful processing where the data subject objects to erasure, or when the data is no longer needed for the purpose of processing but the data subject needs it to formulate, exercise or defend legal claims.",
+"rights.li_e": "<strong>e) Right to portability</strong> (Art. 20 GDPR and Art. 17 LOPDGDD): the right to have whoever processes your personal data transfer it to another company or professional you designate, in a structured, commonly used and machine-readable format. If a copy of the data is requested, the data controller must process the data automatically in a \"structured, commonly used format\". If a transfer of data to another controller is requested, the requirements are that the data be processed automatically by the controller, that the data was provided by the data subject, and that the processing is based on consent or a contract.",
+"rights.li_f": "<strong>f) Right to object</strong> (Art. 21 GDPR and Art. 18 LOPDGDD): the right to request that your personal data not be processed, or that such processing cease, in cases of commercial prospecting.",
+"rights.li_g": "<strong>g) Right not to be subject to automated individual decision-making</strong> (Art. 22 GDPR and Art. 18 LOPDGDD): the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning you or similarly significantly affects you.",
+"rights.p2": "Time limit for exercising these rights: one month, or three months in more complex cases, with the reasons for any such delay provided within the first month.",
+"rights.p3": "In addition to all these rights, data subjects have the right to lodge a complaint with the supervisory authority of any European Union member state if they believe the processing of their personal data does not comply with the GDPR or the LOPDGDD.",
+"retention.h2": "Retention periods",
+"retention.p1": "Personal data will generally be kept until the relationship between the data controller and the data subject ends, unless the data subject requests its deletion beforehand.",
+"retention.p2": "Once the relationship has ended, to the extent that data subjects' personal data remains relevant for the company's liability towards data processors, that data will be kept, duly blocked, available to the competent judicial authorities or public administrations, for as long as liability arising from the processing may be claimed.",
+"security.h2": "Security measures",
+"security.p": "The data controller has adopted all technical and organisational measures necessary to guarantee the security and integrity of the personal data it processes, as well as to prevent its loss, alteration and/or access by unauthorised third parties. Notwithstanding the above, the user acknowledges and accepts that security measures on the Internet are not impregnable.",
+"transfers.h2": "Transfers to third countries",
+"transfers.p": "There are no international transfers outside the European Union.",
+"footer.legalNotice": "Legal notice & privacy",
+"footer.cookiesPolicy": "Cookie policy",
+"footer.termsConditions": "Terms & conditions"
+},
+pt: {
+"legal.back": "← Voltar a Mushbits",
+"legal.updated": "Última atualização:",
+"legal.h1": "Aviso Legal e Política de Privacidade",
+"ident.h2": "Identificação do responsável pelo site",
+"ident.p1": "As presentes disposições regulam a utilização do serviço do portal de Internet <a href=\"https://www.mushbits.com\">www.mushbits.com</a>, domínio de titularidade da CARLOMI 25 S.L., com N.I.F. B75628826, com sede em Camino de la Mazorra S/N, de Autol (La Rioja), telefone 622684812 e email info@mushbits.com.",
+"ident.p2": "Este é um site que a empresa mencionada disponibiliza aos utilizadores da Internet, implicando a utilização deste portal a aceitação por parte do utilizador das condições de uso incluídas neste aviso.",
+"ident.p3": "O titular adverte que tanto os conteúdos e serviços deste site, como as próprias condições de utilização, podem ser modificados sem aviso prévio. Além disso, informa que poderá terminar, suspender ou interromper, a qualquer momento sem necessidade de aviso prévio, o acesso aos conteúdos da página, sem que o utilizador possa exigir qualquer indemnização.",
+"ident.p4": "Caso não aceite as cláusulas estabelecidas no presente Aviso Legal, deverá abster-se de aceder e/ou utilizar os serviços e/ou conteúdos disponibilizados neste portal, devendo abandoná-lo.",
+"ip.h2": "Propriedade Intelectual e Industrial",
+"ip.p1": "Todos os conteúdos deste site, incluindo textos, fotografias, gráficos, imagens, ícones, tecnologia, software, links e demais conteúdos audiovisuais ou sonoros, bem como o seu design gráfico e códigos-fonte, são propriedade do titular ou de terceiros, não se podendo entender cedido ao utilizador nenhum dos direitos de exploração reconhecidos pela normativa vigente em matéria de propriedade intelectual sobre os mesmos, salvo os que resultem estritamente necessários para a utilização do portal.",
+"ip.p2": "As marcas, nomes comerciais ou sinais distintivos são propriedade do titular ou de terceiros, não se podendo entender que o acesso ao portal atribui qualquer direito sobre as referidas marcas, nomes comerciais ou sinais distintivos.",
+"ip.p3": "A titular não garante que os conteúdos sejam precisos ou isentos de erros, nem que a livre utilização dos mesmos pelo utilizador não viole os direitos de terceiros. O bom ou mau uso desta página e dos seus conteúdos é da responsabilidade do utilizador.",
+"ip.p4": "Da mesma forma, fica proibida a reprodução, retransmissão, cópia, cessão ou redifusão, total ou parcial, da informação contida na página, seja qual for a sua finalidade e o meio utilizado para tal, sem autorização prévia da responsável.",
+"terms.h2": "Condições de Utilização do Portal",
+"terms.general.h3": "a) Geral",
+"terms.general.p": "O utilizador fica obrigado a não utilizar a página para a realização de atividades contrárias às leis, à moral, à ordem pública e, em geral, obriga-se a fazer um uso correto do portal em conformidade com as disposições legais e as cláusulas do presente Aviso Legal, respondendo perante o titular por qualquer dano e prejuízo que possam derivar do incumprimento dessa obrigação.",
+"terms.content.h3": "b) Conteúdos",
+"terms.content.p1": "O utilizador obriga-se a utilizar os conteúdos da presente página em conformidade com o presente Aviso Legal, abstendo-se de reproduzir, copiar, distribuir, disponibilizar, comunicar publicamente, transformar ou modificar os conteúdos, exceto nos casos autorizados por lei ou expressamente consentidos pelo titular.",
+"terms.content.p2": "O conteúdo dos serviços oferecidos e a sua utilização ficam limitados a utilizadores maiores de 18 anos. Recorda-se aos utilizadores maiores de idade que tenham menores a seu cargo que será da sua exclusiva responsabilidade determinar que serviços e/ou conteúdos não são apropriados para a idade destes últimos. Caso ocorra o acesso e registo por parte de um menor, presumir-se-á que esse acesso foi realizado com autorização prévia e expressa dos seus pais, tutores ou representantes legais, reservando-se o titular o direito de realizar as verificações e comprovações que considere oportunas a este respeito.",
+"terms.forms.h3": "c) Formulários de recolha de dados",
+"terms.forms.p": "Sem prejuízo do disposto na cláusula relativa à Proteção de Dados Pessoais, toda a informação que o utilizador facilite através dos formulários do portal deverá ser verdadeira, garantindo a autenticidade de todos os dados que comunique, sendo o utilizador o único responsável pelas declarações falsas ou inexatas que faça e pelos prejuízos que daí possam derivar.",
+"terms.links.h3": "d) Inclusão de links",
+"terms.links.p1": "Esta página pode incluir links para sites de terceiros. Reiteramos que as páginas pertencentes a esses terceiros não foram revistas nem são objeto de controlos por parte da titular deste site, pelo que esta não poderá ser considerada responsável pelos conteúdos desses sites, nem pelas medidas que se adotem relativas à sua privacidade ou ao tratamento dos seus dados pessoais ou outros que daí possam derivar.",
+"terms.links.p2": "O utilizador que pretenda incluir links a partir de páginas da sua propriedade deverá obter o consentimento expresso e cumprir as condições abaixo indicadas:",
+"terms.links.p3": "O link vinculará apenas à página principal do portal, não podendo reproduzi-la de nenhuma forma.",
+"terms.links.p4": "Fica em todo o caso proibido, de acordo com a legislação aplicável, estabelecer enquadramentos de qualquer tipo que permitam a visualização dos conteúdos através de endereços de Internet diferentes dos do portal e, em qualquer caso, quando se visualizem conjuntamente os conteúdos alheios ao portal de forma que:",
+"terms.links.li1": "Produza ou possa produzir erro, confusão ou engano nos utilizadores sobre a verdadeira proveniência do serviço.",
+"terms.links.li2": "Constitua um ato de comparação ou imitação desleal.",
+"terms.links.li3": "Sirva para aproveitar a reputação da marca e o prestígio da empresa ou profissional.",
+"terms.links.p5": "No entanto, a titular reserva-se o direito de oposição à ativação de links com o seu site.",
+"liability.h2": "Exclusão de responsabilidade",
+"liability.p1": "A titular deste portal atua exclusivamente como responsável pela página na sua condição de prestadora de um serviço de informação e conteúdos, quer sobre os seus próprios serviços, quer sobre serviços de terceiros com os quais tenha celebrado acordos, não se responsabilizando pelos conteúdos que, contrariamente às presentes condições, os utilizadores possam enviar ou publicar, sendo o utilizador o único responsável pela veracidade e licitude dos mesmos. Também não se responsabiliza pelas decisões tomadas a partir da informação fornecida no portal, nem pelos danos e prejuízos produzidos ao utilizador ou a terceiros em virtude de atuações que tenham como único fundamento a informação obtida no portal.",
+"liability.p2": "Em concreto, o titular também não se responsabiliza por:",
+"liability.li1": "A qualidade do serviço, a velocidade de acesso, o correto funcionamento, nem a disponibilidade ou continuidade de funcionamento do site.",
+"liability.li2": "Os danos que possam ser causados nos equipamentos do utilizador pela utilização da Página.",
+"liability.li3": "Os casos em que um terceiro, violando as medidas de segurança estabelecidas, aceda às mensagens ou as utilize para o envio de vírus informáticos.",
+"liability.li4": "Os vícios e defeitos de toda a classe dos conteúdos transmitidos, difundidos, armazenados ou disponibilizados.",
+"liability.li5": "A licitude, fiabilidade e utilidade dos conteúdos que os utilizadores transmitam através da utilização da página ou dos serviços nela oferecidos, bem como a sua veracidade ou exatidão.",
+"liability.p3": "A título exemplificativo e não limitativo, o utilizador será responsável por:",
+"liability.li6": "Pelos conteúdos introduzidos por si, especialmente pelos dados e informações introduzidos e enviados através do portal web.",
+"liability.li7": "Pela realização de qualquer tipo de atuação nas páginas de terceiros, ou atuações ilícitas, lesivas de direitos, nocivas e/ou prejudiciais.",
+"liability.p4": "O incumprimento de qualquer das anteriores obrigações por parte do utilizador poderá implicar a adoção das medidas oportunas amparadas no Direito e no exercício dos seus direitos ou obrigações por parte da empresa, podendo chegar à eliminação ou bloqueio da conta do utilizador infrator, sem que haja possibilidade de qualquer indemnização pelos danos e prejuízos causados.",
+"law.h2": "Legislação",
+"law.p": "O presente Aviso Legal rege-se, em todos e cada um dos seus pontos, e no que nele não seja especificado, pela lei espanhola em vigor.",
+"privacy.h1": "Política de Privacidade e Proteção de Dados",
+"privacy.p1": "Em conformidade com o Regulamento (UE) 2016/679, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais, e a Lei Orgânica espanhola 3/2018, de 5 de dezembro, de Proteção de Dados Pessoais e garantia dos direitos digitais, o responsável pelo tratamento informa que os dados pessoais dos utilizadores recolhidos através do site serão incorporados e tratados num ficheiro automatizado da sua propriedade, constante do seu Registo de Atividades de Tratamento, e que será gerido exclusivamente com a finalidade de administrar a relação com os titulares dos dados.",
+"privacy.p2": "Ao carregar no botão \"enviar\" (ou equivalente), o utilizador consente o tratamento dos seus dados por parte do titular e declara que a informação e os dados que facilita são verdadeiros, exatos, completos e atualizados, sendo responsável por qualquer dano ou prejuízo que possa resultar do incumprimento dessa obrigação. Para que a informação facilitada esteja sempre atualizada e não contenha erros, o utilizador deverá comunicar as alterações dos seus dados pessoais que se vão produzindo, bem como as retificações de dados errados caso detete algum.",
+"privacy.p3": "O titular compromete-se a que os dados pessoais solicitados sejam estritamente os necessários para realizar o serviço solicitado. Da mesma forma, como responsável pelo ficheiro, compromete-se a manter o sigilo e a confidencialidade sobre os dados pessoais que lhe sejam facultados, adotando para isso todas as medidas de segurança necessárias para evitar a sua perda, modificação sem consentimento ou acessos não autorizados, de acordo com a normativa citada.",
+"privacy.p4": "Por outro lado, com base no disposto na Lei 34/2002, de 11 de julho, de Serviços da Sociedade da Informação e de Comércio Eletrónico, o titular compromete-se a não enviar publicidade por correio eletrónico sem ter obtido previamente a autorização expressa do destinatário.",
+"privacy.p5": "Esta política de privacidade aplica-se ao tratamento de dados dos utilizadores do site www.mushbits.com.",
+"data.h2": "Dados recolhidos",
+"data.p": "Os dados recolhidos através deste site, que o responsável pelo tratamento poderá utilizar para a finalidade para a qual foram facultados, são os seguintes:",
+"data.li1": "Dados de identificação: nome, email e telefone.",
+"purpose.h2": "Finalidades e base jurídica do tratamento",
+"purpose.p1": "Em função do formulário ou secção a que o utilizador aceda, e de acordo com a informação que nos facilite, esta será utilizada para as finalidades descritas de seguida, pelo que aceita expressa e livremente, de forma inequívoca, o tratamento dos seus dados de acordo com as seguintes finalidades:",
+"purpose.li1": "a) Informação sobre os produtos e serviços oferecidos pela empresa.",
+"purpose.li2": "b) Manutenção do contacto com os clientes ou terceiros através da secção \"Contacto\".",
+"purpose.p2": "O responsável pelo tratamento, quando preveja um tratamento posterior de dados pessoais para uma finalidade diferente daquela para a qual foram recolhidos, fornecerá ao titular dos dados, antes desse tratamento posterior, informação sobre a nova finalidade com que serão tratados os seus dados pessoais e qualquer afirmação pertinente, solicitando o seu consentimento para tal.",
+"purpose.p3": "Além disso, quando o responsável pelo tratamento obtenha dados pessoais por vias diferentes da cedência por parte do titular dos dados, este será informado da sua origem, do tipo de dados em causa, bem como da fonte de onde provêm.",
+"third.h2": "Dados de terceiros",
+"third.p": "No caso de o utilizador facultar dados pessoais de terceiros, declara ter informado previamente essas pessoas sobre o conteúdo dos dados facultados, a sua proveniência, a existência e finalidade do ficheiro onde se contêm os seus dados, os destinatários dessa informação, a possibilidade de exercer os direitos de acesso, retificação, cancelamento, oposição, limitação e portabilidade, bem como os dados identificativos da titular deste site. Neste sentido, é da sua exclusiva responsabilidade informar dessa circunstância os terceiros cujos dados nos vai ceder, não assumindo a responsável pelo tratamento qualquer responsabilidade pelo incumprimento deste preceito por parte do utilizador.",
+"recipients.h2": "Destinatários",
+"recipients.p": "Os dados pessoais dos titulares serão comunicados aos destinatários indicados de seguida:",
+"recipients.li1": "a) Aos subcontratantes a quem corresponda realizar certas prestações de serviços tais como serviços informáticos e assessoria integral.",
+"recipients.li2": "b) Às autoridades e organismos competentes, na medida necessária para o cumprimento de obrigações legais. Estes organismos são ou podem ser a Administração tributária, a Segurança Social, bancos e entidades financeiras e corpos e forças de segurança do estado.",
+"rights.h2": "Direitos",
+"rights.p1": "Informa-se igualmente o utilizador de que pode, a qualquer momento, exercer os direitos de acesso, retificação, supressão, limitação do tratamento, portabilidade e oposição reconhecidos pela normativa, notificando o titular cujos dados encabeçam o presente documento.",
+"rights.li_a": "<strong>a) Direito de acesso</strong> (art. 15.º do R.G.P.D. e art. 13.º da L.O.P.D.G.D.D.): direito a obter informação sobre o tratamento dos seus dados pessoais, a finalidade e a origem.",
+"rights.li_b": "<strong>b) Direito de retificação</strong> (art. 16.º do R.G.P.D. e art. 14.º da L.O.P.D.G.D.D.): direito a solicitar a modificação dos seus dados pessoais por serem incorretos ou incompletos.",
+"rights.li_c": "<strong>c) Direito de supressão, cancelamento ou esquecimento</strong> (art. 17.º do R.G.P.D. e art. 15.º da L.O.P.D.G.D.D.): direito a solicitar a eliminação definitiva dos dados pessoais que resultem excessivos ou inadequados. Em concreto, o utilizador poderá revogar o consentimento prestado para o envio de comunicações comerciais enviando um email para o endereço do responsável detalhado acima, indicando Cancelamento de Subscrição.",
+"rights.li_d": "<strong>d) Direito à limitação</strong> (art. 18.º do R.G.P.D. e art. 16.º da L.O.P.D.G.D.D.): direito a que os dados sejam marcados de forma a evitar que o responsável os trate no futuro. Pode haver limitação em caso de impugnação da exatidão dos dados, tratamentos ilícitos em que o titular se opõe à supressão, ou quando os dados já não forem necessários para a finalidade do tratamento, mas o titular necessitar deles para a formulação, o exercício ou a defesa de reclamações.",
+"rights.li_e": "<strong>e) Direito de portabilidade</strong> (art. 20.º do R.G.P.D. e art. 17.º da L.O.P.D.G.D.D.): direito a que quem trate os seus dados pessoais os ceda ou transfira para outra empresa ou profissional que o titular indique, num formato estruturado, inteligível e automatizado. Caso seja solicitada uma cópia dos dados, o requisito é que o responsável pelo tratamento trate os dados de forma automatizada num \"formato estruturado e de uso comum\". Caso seja solicitada a transferência dos dados para outro responsável, os requisitos são: que os dados sejam tratados automaticamente pelo responsável, que os dados tenham sido fornecidos pelo próprio titular, ou que o tratamento se baseie no consentimento ou num contrato.",
+"rights.li_f": "<strong>f) Direito de oposição</strong> (art. 21.º do R.G.P.D. e art. 18.º da L.O.P.D.G.D.D.): direito a solicitar que não seja feito uso do tratamento dos seus dados pessoais ou que o mesmo cesse nos casos de prospeção comercial.",
+"rights.li_g": "<strong>g) Não ser objeto de decisões individuais automatizadas</strong> (art. 22.º do R.G.P.D. e art. 18.º da L.O.P.D.G.D.D.): direito a não ser objeto de uma decisão baseada exclusivamente no tratamento automatizado, incluindo a definição de perfis, que produza efeitos jurídicos sobre si ou o afete significativamente de forma semelhante.",
+"rights.p2": "Prazo para exercer estes direitos: um mês ou três meses em casos mais complexos, informando dentro do primeiro mês das razões para tal atraso.",
+"rights.p3": "Além de todos estes direitos, o titular dos dados tem direito a apresentar uma reclamação junto da Autoridade de controlo de qualquer Estado da União Europeia, se considerar que o tratamento dos seus dados pessoais não respeita o disposto no R.G.P.D. ou na L.O.P.D.G.D.D.",
+"retention.h2": "Prazos de conservação",
+"retention.p1": "Os dados pessoais serão conservados, como norma geral, até ao termo da relação entre o responsável pelo tratamento e o titular dos dados, salvo se este solicitar previamente a sua supressão.",
+"retention.p2": "Uma vez concluída a relação, na medida em que os dados pessoais dos titulares sejam relevantes para efeitos da responsabilidade da empresa perante os subcontratantes, esses dados serão conservados, devidamente bloqueados, à disposição das autoridades judiciais ou das administrações públicas competentes, para efeitos da exigência das responsabilidades derivadas do tratamento, pelo prazo de prescrição.",
+"security.h2": "Medidas de segurança",
+"security.p": "O responsável pelo tratamento adotou todas as medidas técnicas e organizativas necessárias para garantir a segurança e integridade dos dados pessoais que trata, bem como para evitar a sua perda, alteração e/ou acesso por parte de terceiros não autorizados. Não obstante o anterior, o utilizador reconhece e aceita que as medidas de segurança na Internet não são inexpugnáveis.",
+"transfers.h2": "Transferências para países terceiros",
+"transfers.p": "Não existem transferências internacionais fora da União Europeia.",
+"footer.legalNotice": "Aviso legal e privacidade",
+"footer.cookiesPolicy": "Política de cookies",
+"footer.termsConditions": "Termos e condições"
+},
+fr: {
+"legal.back": "← Retour à Mushbits",
+"legal.updated": "Dernière mise à jour :",
+"legal.h1": "Mentions Légales et Politique de Confidentialité",
+"ident.h2": "Identification du responsable du site",
+"ident.p1": "Les présentes dispositions régissent l'utilisation du service du portail Internet <a href=\"https://www.mushbits.com\">www.mushbits.com</a>, domaine appartenant à CARLOMI 25 S.L., N° d'identification fiscale B75628826, domicilié Camino de la Mazorra S/N, à Autol (La Rioja), téléphone 622684812 et email info@mushbits.com.",
+"ident.p2": "Il s'agit d'un site web que l'entreprise susmentionnée met à la disposition des internautes, l'utilisation de ce portail impliquant l'acceptation par l'utilisateur des conditions d'utilisation incluses dans le présent avis.",
+"ident.p3": "Le titulaire avertit que tant les contenus et services de ce site web que les conditions d'utilisation elles-mêmes peuvent être modifiés sans préavis. Il informe en outre qu'il pourra mettre fin, suspendre ou interrompre, à tout moment et sans préavis, l'accès aux contenus du site, sans que l'utilisateur ne puisse exiger aucune indemnisation.",
+"ident.p4": "En cas de non-acceptation des clauses établies dans les présentes Mentions Légales, vous devez vous abstenir d'accéder et/ou d'utiliser les services et/ou contenus mis à votre disposition sur ce portail, et le quitter.",
+"ip.h2": "Propriété Intellectuelle et Industrielle",
+"ip.p1": "Tous les contenus de ce site web, y compris les textes, photographies, graphiques, images, icônes, technologies, logiciels, liens et autres contenus audiovisuels ou sonores, ainsi que leur conception graphique et leur code source, sont la propriété du titulaire ou de tiers, sans qu'aucun des droits d'exploitation reconnus par la réglementation en vigueur en matière de propriété intellectuelle ne puisse être considéré comme cédé à l'utilisateur, à l'exception de ceux strictement nécessaires à l'utilisation du portail.",
+"ip.p2": "Les marques, noms commerciaux ou signes distinctifs sont la propriété du titulaire ou de tiers, et l'accès au portail n'attribue aucun droit sur lesdites marques, noms commerciaux ou signes distinctifs.",
+"ip.p3": "Le titulaire ne garantit pas que les contenus soient exacts ou exempts d'erreurs, ni que leur libre utilisation par l'utilisateur ne porte pas atteinte aux droits de tiers. Le bon ou le mauvais usage de cette page et de ses contenus relève de la responsabilité de l'utilisateur.",
+"ip.p4": "De même, la reproduction, la retransmission, la copie, la cession ou la rediffusion, totale ou partielle, des informations contenues sur la page sont interdites, quelle qu'en soit la finalité et le moyen utilisé, sans autorisation préalable de la responsable.",
+"terms.h2": "Conditions d'Utilisation du Portail",
+"terms.general.h3": "a) Généralités",
+"terms.general.p": "L'utilisateur s'engage à ne pas utiliser le site pour mener des activités contraires à la loi, à la morale ou à l'ordre public et, en général, s'engage à faire un usage correct du portail conformément aux dispositions légales et aux clauses des présentes Mentions Légales, répondant envers le titulaire de tout dommage et préjudice pouvant découler du non-respect de cette obligation.",
+"terms.content.h3": "b) Contenus",
+"terms.content.p1": "L'utilisateur s'engage à utiliser les contenus de cette page conformément aux présentes Mentions Légales, en s'abstenant de reproduire, copier, distribuer, mettre à disposition, communiquer publiquement, transformer ou modifier les contenus, sauf dans les cas autorisés par la loi ou expressément consentis par le titulaire.",
+"terms.content.p2": "Le contenu des services proposés et leur utilisation sont réservés aux utilisateurs majeurs de 18 ans. Il est rappelé aux utilisateurs majeurs ayant des mineurs à charge qu'il est de leur seule responsabilité de déterminer quels services et/ou contenus ne sont pas appropriés à l'âge de ces derniers. En cas d'accès et d'inscription par un mineur, il sera présumé que cet accès a été effectué avec l'autorisation préalable et expresse de ses parents, tuteurs ou représentants légaux, le titulaire se réservant le droit d'effectuer toutes les vérifications qu'il jugera opportunes à cet égard.",
+"terms.forms.h3": "c) Formulaires de collecte de données",
+"terms.forms.p": "Sans préjudice de ce qui est prévu dans la clause relative à la Protection des Données à Caractère Personnel, toute information fournie par l'utilisateur via les formulaires du portail doit être véridique, garantissant l'authenticité de toutes les données communiquées, l'utilisateur étant seul responsable des déclarations fausses ou inexactes qu'il fait et des préjudices qui pourraient en découler.",
+"terms.links.h3": "d) Insertion de liens",
+"terms.links.p1": "Cette page peut inclure des liens vers des sites tiers. Nous réitérons que les pages appartenant à ces tiers n'ont pas été examinées ni contrôlées par la responsable de ce site, qui ne pourra donc être tenue responsable des contenus de ces sites, ni des mesures adoptées concernant leur confidentialité ou le traitement de leurs données à caractère personnel ou autres pouvant en découler.",
+"terms.links.p2": "L'utilisateur souhaitant insérer des liens depuis des pages lui appartenant doit obtenir le consentement exprès et respecter les conditions suivantes :",
+"terms.links.p3": "Le lien ne pointera que vers la page principale du portail et ne pourra en aucun cas la reproduire.",
+"terms.links.p4": "Il est en tout cas interdit, conformément à la législation applicable, d'établir des cadres de quelque type que ce soit permettant la visualisation des contenus via des adresses Internet différentes de celles du portail et, dans tous les cas, lorsque des contenus étrangers au portail sont affichés conjointement de manière à :",
+"terms.links.li1": "Produire ou pouvoir produire une erreur, une confusion ou une tromperie chez les utilisateurs quant à la véritable origine du service.",
+"terms.links.li2": "Constituer un acte de comparaison ou d'imitation déloyale.",
+"terms.links.li3": "Servir à tirer parti de la réputation de la marque et du prestige de l'entreprise ou du professionnel.",
+"terms.links.p5": "La responsable se réserve toutefois le droit de s'opposer à l'activation de liens vers son site web.",
+"liability.h2": "Exclusion de responsabilité",
+"liability.p1": "La responsable de ce portail agit exclusivement en tant que responsable de la page en sa qualité de prestataire d'un service d'information et de contenus, que ce soit sur ses propres services ou sur des services de tiers avec lesquels elle a conclu des accords, n'étant pas responsable des contenus que, contrairement aux présentes conditions, les utilisateurs pourraient envoyer ou publier, l'utilisateur étant seul responsable de leur véracité et de leur licéité. Elle n'est pas non plus responsable des décisions prises à partir des informations fournies sur le portail, ni des dommages et préjudices causés à l'utilisateur ou à des tiers du fait d'actions fondées uniquement sur les informations obtenues sur le portail.",
+"liability.p2": "En particulier, le titulaire n'est pas non plus responsable de :",
+"liability.li1": "La qualité du service, la vitesse d'accès, le bon fonctionnement, ni la disponibilité ou la continuité de fonctionnement du site web.",
+"liability.li2": "Les dommages pouvant être causés aux équipements de l'utilisateur du fait de l'utilisation de la Page.",
+"liability.li3": "Les cas où un tiers, en violant les mesures de sécurité établies, accède aux messages ou les utilise pour l'envoi de virus informatiques.",
+"liability.li4": "Les vices et défauts de toute nature des contenus transmis, diffusés, stockés ou mis à disposition.",
+"liability.li5": "La licéité, la fiabilité et l'utilité des contenus que les utilisateurs transmettent en utilisant la page ou les services qui y sont proposés, ainsi que leur véracité ou exactitude.",
+"liability.p3": "À titre indicatif et non limitatif, l'utilisateur sera responsable :",
+"liability.li6": "Des contenus qu'il introduit, en particulier des données et informations saisies et envoyées via le portail web.",
+"liability.li7": "De la réalisation de tout type d'action sur des pages de tiers, ou d'actions illicites, portant atteinte aux droits, nuisibles et/ou préjudiciables.",
+"liability.p4": "Le non-respect par l'utilisateur de l'une quelconque des obligations précédentes pourra entraîner l'adoption des mesures appropriées prévues par la loi et l'exercice par l'entreprise de ses droits ou obligations, pouvant aller jusqu'à la suppression ou au blocage du compte de l'utilisateur contrevenant, sans possibilité d'indemnisation pour les dommages et préjudices causés.",
+"law.h2": "Législation",
+"law.p": "Les présentes Mentions Légales sont régies, dans leur intégralité, et pour tout ce qui n'y est pas spécifié, par la loi espagnole en vigueur.",
+"privacy.h1": "Politique de Confidentialité et Protection des Données",
+"privacy.p1": "Conformément au Règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel, et à la Loi organique espagnole 3/2018 du 5 décembre relative à la protection des données personnelles et à la garantie des droits numériques, le responsable du traitement informe que les données à caractère personnel des utilisateurs collectées via le site web seront intégrées et traitées dans un fichier automatisé lui appartenant, figurant dans son Registre des Activités de Traitement, et géré exclusivement dans le but d'administrer la relation avec les personnes concernées.",
+"privacy.p2": "En cliquant sur le bouton \"envoyer\" (ou équivalent), l'utilisateur consent au traitement de ses données par le titulaire et déclare que les informations et données fournies sont vraies, exactes, complètes et à jour, étant responsable de tout dommage ou préjudice pouvant résulter du non-respect de cette obligation. Pour que les informations fournies restent toujours à jour et exemptes d'erreurs, l'utilisateur devra communiquer les modifications de ses données à caractère personnel au fur et à mesure qu'elles se produisent, ainsi que les rectifications de données erronées qu'il pourrait détecter.",
+"privacy.p3": "Le titulaire s'engage à ce que les données à caractère personnel demandées soient strictement nécessaires à la réalisation du service demandé. De même, en tant que responsable du fichier, il s'engage à maintenir le secret et la confidentialité des données à caractère personnel qui lui sont fournies, en adoptant à cet effet toutes les mesures de sécurité nécessaires pour éviter leur perte, leur modification sans consentement ou leur accès non autorisé, conformément à la réglementation citée.",
+"privacy.p4": "Par ailleurs, conformément à la Loi 34/2002 du 11 juillet sur les services de la société de l'information et le commerce électronique, le titulaire s'engage à ne pas envoyer de publicité par courrier électronique sans avoir préalablement obtenu l'autorisation expresse du destinataire.",
+"privacy.p5": "Cette politique de confidentialité s'applique au traitement des données des utilisateurs du site www.mushbits.com.",
+"data.h2": "Données collectées",
+"data.p": "Les données collectées via ce site, que le responsable du traitement pourra utiliser aux fins pour lesquelles elles ont été fournies, sont les suivantes :",
+"data.li1": "Données d'identification : nom, email et téléphone.",
+"purpose.h2": "Finalités et base juridique du traitement",
+"purpose.p1": "En fonction du formulaire ou de la section à laquelle l'utilisateur accède, et selon les informations qu'il nous fournit, celles-ci seront utilisées aux fins décrites ci-après, l'utilisateur acceptant donc expressément, librement et sans équivoque le traitement de ses données conformément aux finalités suivantes :",
+"purpose.li1": "a) Informations sur les produits et services proposés par l'entreprise.",
+"purpose.li2": "b) Maintien du contact avec les clients ou tiers via la rubrique \"Contact\".",
+"purpose.p2": "Lorsque le responsable du traitement envisage un traitement ultérieur des données personnelles à des fins autres que celles pour lesquelles elles ont été collectées, il fournira à la personne concernée, avant ce traitement ultérieur, des informations sur la nouvelle finalité pour laquelle ses données personnelles seront traitées et toute déclaration pertinente, en sollicitant son consentement.",
+"purpose.p3": "En outre, lorsque le responsable du traitement obtient des données personnelles par des moyens autres que leur fourniture par la personne concernée, celle-ci sera informée de leur origine, du type de données concerné, ainsi que de la source dont elles proviennent.",
+"third.h2": "Données de tiers",
+"third.p": "Si l'utilisateur fournit des données à caractère personnel de tiers, il déclare avoir préalablement informé ces personnes du contenu des données fournies, de leur origine, de l'existence et de la finalité du fichier dans lequel sont conservées leurs données, des destinataires de ces informations, de la possibilité d'exercer les droits d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité, ainsi que des données d'identification de la responsable de ce site. À cet égard, il est de sa seule responsabilité d'informer de cette circonstance les tiers dont il nous cède les données, la responsable du traitement n'assumant aucune responsabilité en cas de non-respect de cette disposition par l'utilisateur.",
+"recipients.h2": "Destinataires",
+"recipients.p": "Les données personnelles des personnes concernées seront communiquées aux destinataires indiqués ci-après :",
+"recipients.li1": "a) Aux sous-traitants chargés d'assurer certaines prestations de services telles que des services informatiques et un conseil intégral.",
+"recipients.li2": "b) Aux autorités et organismes compétents, dans la mesure nécessaire au respect des obligations légales. Ces organismes sont ou peuvent être l'Administration fiscale, la Sécurité sociale, les banques et établissements financiers, et les corps et forces de sécurité de l'État.",
+"rights.h2": "Droits",
+"rights.p1": "L'utilisateur est également informé qu'il peut, à tout moment, exercer les droits d'accès, de rectification, d'effacement, de limitation du traitement, de portabilité et d'opposition reconnus par la réglementation, en en informant le titulaire dont les données figurent en tête du présent document.",
+"rights.li_a": "<strong>a) Droit d'accès</strong> (art. 15 du RGPD et art. 13 de la LOPDGDD) : droit d'obtenir des informations sur le traitement de vos données personnelles, sa finalité et son origine.",
+"rights.li_b": "<strong>b) Droit de rectification</strong> (art. 16 du RGPD et art. 14 de la LOPDGDD) : droit de demander la modification de vos données personnelles si elles sont incorrectes ou incomplètes.",
+"rights.li_c": "<strong>c) Droit à l'effacement</strong> (art. 17 du RGPD et art. 15 de la LOPDGDD) : droit de demander la suppression définitive des données personnelles excessives ou inappropriées. En particulier, l'utilisateur pourra révoquer le consentement donné à l'envoi de communications commerciales en envoyant un email à l'adresse de la responsable indiquée ci-dessus, en précisant \"Désabonnement\".",
+"rights.li_d": "<strong>d) Droit à la limitation</strong> (art. 18 du RGPD et art. 16 de la LOPDGDD) : droit à ce que les données soient marquées de manière à éviter leur traitement futur par le responsable. Une limitation peut s'appliquer en cas de contestation de l'exactitude des données, de traitements illicites où la personne concernée s'oppose à l'effacement, ou lorsque les données ne sont plus nécessaires aux fins du traitement mais que la personne concernée en a besoin pour la formulation, l'exercice ou la défense de réclamations.",
+"rights.li_e": "<strong>e) Droit à la portabilité</strong> (art. 20 du RGPD et art. 17 de la LOPDGDD) : droit à ce que celui qui traite vos données personnelles les cède ou les transfère à une autre entreprise ou à un autre professionnel que vous indiquez, dans un format structuré, intelligible et automatisé. Si une copie des données est demandée, le responsable du traitement doit traiter les données de manière automatisée dans un \"format structuré et couramment utilisé\". Si le transfert des données à un autre responsable est demandé, les conditions sont les suivantes : que les données soient traitées automatiquement par le responsable, qu'elles aient été fournies par la personne concernée, ou que le traitement soit fondé sur le consentement ou sur un contrat.",
+"rights.li_f": "<strong>f) Droit d'opposition</strong> (art. 21 du RGPD et art. 18 de la LOPDGDD) : droit de demander que vos données personnelles ne soient pas traitées, ou que ce traitement cesse, dans les cas de prospection commerciale.",
+"rights.li_g": "<strong>g) Droit de ne pas faire l'objet de décisions individuelles automatisées</strong> (art. 22 du RGPD et art. 18 de la LOPDGDD) : droit de ne pas faire l'objet d'une décision fondée exclusivement sur un traitement automatisé, y compris le profilage, produisant des effets juridiques à votre égard ou vous affectant de manière significative de façon similaire.",
+"rights.p2": "Délai pour exercer ces droits : un mois, ou trois mois dans les cas les plus complexes, en informant dans le premier mois des raisons de ce délai.",
+"rights.p3": "Outre tous ces droits, la personne concernée a le droit d'introduire une réclamation auprès de l'autorité de contrôle de tout État membre de l'Union européenne si elle estime que le traitement de ses données personnelles n'est pas conforme au RGPD ou à la LOPDGDD.",
+"retention.h2": "Durées de conservation",
+"retention.p1": "Les données personnelles seront conservées, en règle générale, jusqu'à la fin de la relation entre le responsable du traitement et la personne concernée, sauf si celle-ci en demande la suppression au préalable.",
+"retention.p2": "Une fois la relation terminée, dans la mesure où les données personnelles des personnes concernées restent pertinentes aux fins de la responsabilité de l'entreprise envers les sous-traitants, ces données seront conservées, dûment verrouillées, à la disposition des autorités judiciaires ou des administrations publiques compétentes, pour l'exercice des responsabilités découlant du traitement, pendant le délai de prescription.",
+"security.h2": "Mesures de sécurité",
+"security.p": "Le responsable du traitement a adopté toutes les mesures techniques et organisationnelles nécessaires pour garantir la sécurité et l'intégrité des données personnelles qu'il traite, ainsi que pour éviter leur perte, leur altération et/ou leur accès par des tiers non autorisés. Nonobstant ce qui précède, l'utilisateur reconnaît et accepte que les mesures de sécurité sur Internet ne sont pas inviolables.",
+"transfers.h2": "Transferts vers des pays tiers",
+"transfers.p": "Il n'existe pas de transferts internationaux en dehors de l'Union européenne.",
+"footer.legalNotice": "Mentions légales et confidentialité",
+"footer.cookiesPolicy": "Politique de cookies",
+"footer.termsConditions": "Conditions générales"
+},
+it: {
+"legal.back": "← Torna a Mushbits",
+"legal.updated": "Ultimo aggiornamento:",
+"legal.h1": "Note Legali e Informativa sulla Privacy",
+"ident.h2": "Identificazione del responsabile del sito",
+"ident.p1": "Le presenti disposizioni regolano l'uso del servizio del portale Internet <a href=\"https://www.mushbits.com\">www.mushbits.com</a>, dominio di proprietà di CARLOMI 25 S.L., con C.F./P.IVA equivalente B75628826, con sede in Camino de la Mazorra S/N, Autol (La Rioja), telefono 622684812 ed email info@mushbits.com.",
+"ident.p2": "Questo è un sito web che l'azienda menzionata mette a disposizione degli utenti di Internet, e l'utilizzo di questo portale implica l'accettazione da parte dell'utente delle condizioni d'uso incluse nel presente avviso.",
+"ident.p3": "Il titolare avverte che sia i contenuti e i servizi di questo sito web, sia le condizioni d'uso stesse, possono essere modificati senza preavviso. Informa inoltre che potrà terminare, sospendere o interrompere, in qualsiasi momento e senza preavviso, l'accesso ai contenuti del sito, senza che l'utente possa richiedere alcun risarcimento.",
+"ident.p4": "In caso di mancata accettazione delle clausole stabilite nelle presenti Note Legali, l'utente dovrà astenersi dall'accedere e/o utilizzare i servizi e/o i contenuti messi a disposizione in questo portale, procedendo ad abbandonarlo.",
+"ip.h2": "Proprietà Intellettuale e Industriale",
+"ip.p1": "Tutti i contenuti di questo sito web, compresi testi, fotografie, grafica, immagini, icone, tecnologia, software, link e altri contenuti audiovisivi o sonori, nonché il loro design grafico e codici sorgente, sono di proprietà del titolare o di terzi, senza che possa intendersi ceduto all'utente alcuno dei diritti di sfruttamento riconosciuti dalla normativa vigente in materia di proprietà intellettuale, fatta eccezione per quelli strettamente necessari per l'uso del portale.",
+"ip.p2": "I marchi, nomi commerciali o segni distintivi sono di proprietà del titolare o di terzi, e l'accesso al portale non attribuisce alcun diritto su tali marchi, nomi commerciali o segni distintivi.",
+"ip.p3": "Il titolare non garantisce che i contenuti siano accurati o privi di errori, né che il loro libero utilizzo da parte dell'utente non violi i diritti di terzi. Il buon o cattivo uso di questa pagina e dei suoi contenuti è responsabilità dell'utente.",
+"ip.p4": "È inoltre vietata la riproduzione, ritrasmissione, copia, cessione o ridiffusione, totale o parziale, delle informazioni contenute nella pagina, qualunque sia la finalità e il mezzo utilizzato, senza previa autorizzazione della responsabile.",
+"terms.h2": "Condizioni d'Uso del Portale",
+"terms.general.h3": "a) Generale",
+"terms.general.p": "L'utente si impegna a non utilizzare il sito per svolgere attività contrarie alla legge, alla morale o all'ordine pubblico e, in generale, si impegna a fare un uso corretto del portale in conformità con le disposizioni legali e le clausole delle presenti Note Legali, rispondendo nei confronti del titolare per qualsiasi danno derivante dal mancato rispetto di tale obbligo.",
+"terms.content.h3": "b) Contenuti",
+"terms.content.p1": "L'utente si impegna a utilizzare i contenuti di questa pagina in conformità con le presenti Note Legali, astenendosi dal riprodurre, copiare, distribuire, mettere a disposizione, comunicare pubblicamente, trasformare o modificare i contenuti, salvo nei casi autorizzati dalla legge o espressamente consentiti dal titolare.",
+"terms.content.p2": "Il contenuto dei servizi offerti e il loro utilizzo sono riservati a utenti maggiori di 18 anni. Si ricorda agli utenti maggiorenni responsabili di minori che sarà loro esclusiva responsabilità determinare quali servizi e/o contenuti non siano appropriati per l'età di questi ultimi. Qualora un minore acceda e si registri, si presumerà che tale accesso sia avvenuto con autorizzazione previa ed espressa dei genitori, tutori o rappresentanti legali, e il titolare si riserva il diritto di effettuare le verifiche che riterrà opportune al riguardo.",
+"terms.forms.h3": "c) Moduli di raccolta dati",
+"terms.forms.p": "Fermo restando quanto previsto dalla clausola relativa alla Protezione dei Dati Personali, tutte le informazioni fornite dall'utente tramite i moduli del portale dovranno essere veritiere, garantendo l'autenticità di tutti i dati comunicati, essendo l'utente l'unico responsabile per dichiarazioni false o inesatte rilasciate e per i danni che ne possano derivare.",
+"terms.links.h3": "d) Inserimento di link",
+"terms.links.p1": "Questa pagina può includere link a siti di terzi. Ribadiamo che le pagine appartenenti a tali terzi non sono state verificate né sono oggetto di controlli da parte della responsabile di questo sito, che pertanto non potrà essere ritenuta responsabile dei contenuti di tali siti web, né delle misure adottate in merito alla loro privacy o al trattamento dei loro dati personali o altro che ne possa derivare.",
+"terms.links.p2": "L'utente che desideri inserire link da pagine di sua proprietà dovrà ottenere il consenso espresso e rispettare le condizioni di seguito indicate:",
+"terms.links.p3": "Il link collegherà esclusivamente alla pagina principale del portale e non potrà riprodurla in alcun modo.",
+"terms.links.p4": "È in ogni caso vietato, in conformità con la normativa applicabile, stabilire qualsiasi tipo di framing che consenta la visualizzazione dei contenuti tramite indirizzi Internet diversi da quelli del portale e, in ogni caso, quando si visualizzino congiuntamente contenuti estranei al portale in modo tale da:",
+"terms.links.li1": "Generare o poter generare errore, confusione o inganno negli utenti riguardo alla reale provenienza del servizio.",
+"terms.links.li2": "Costituire un atto di comparazione o imitazione sleale.",
+"terms.links.li3": "Servire a sfruttare la reputazione del marchio e il prestigio dell'azienda o del professionista.",
+"terms.links.p5": "La responsabile si riserva tuttavia il diritto di opporsi all'attivazione di link con il proprio sito web.",
+"liability.h2": "Esclusione di responsabilità",
+"liability.p1": "La responsabile di questo portale agisce esclusivamente come responsabile della pagina in qualità di fornitrice di un servizio di informazione e contenuti, sia riguardo ai propri servizi sia a servizi di terzi con cui ha sottoscritto accordi, e non è responsabile dei contenuti che, in violazione delle presenti condizioni, gli utenti potessero inviare o pubblicare, essendo l'utente l'unico responsabile della loro veridicità e liceità. Non è inoltre responsabile delle decisioni prese sulla base delle informazioni fornite nel portale, né dei danni causati all'utente o a terzi derivanti da azioni basate unicamente sulle informazioni ottenute nel portale.",
+"liability.p2": "In particolare, il titolare non è nemmeno responsabile di:",
+"liability.li1": "La qualità del servizio, la velocità di accesso, il corretto funzionamento, né la disponibilità o continuità di funzionamento del sito web.",
+"liability.li2": "I danni che possano essere causati alle apparecchiature dell'utente dall'utilizzo della Pagina.",
+"liability.li3": "I casi in cui un terzo, violando le misure di sicurezza stabilite, acceda ai messaggi o li utilizzi per l'invio di virus informatici.",
+"liability.li4": "I vizi e difetti di qualsiasi tipo dei contenuti trasmessi, diffusi, memorizzati o messi a disposizione.",
+"liability.li5": "La liceità, affidabilità e utilità dei contenuti che gli utenti trasmettono utilizzando la pagina o i servizi in essa offerti, nonché la loro veridicità o accuratezza.",
+"liability.p3": "A titolo esemplificativo e non esaustivo, l'utente sarà responsabile per:",
+"liability.li6": "I contenuti da lui introdotti, in particolare i dati e le informazioni inseriti e inviati tramite il portale web.",
+"liability.li7": "Lo svolgimento di qualsiasi tipo di azione su pagine di terzi, o azioni illecite, lesive di diritti, dannose e/o pregiudizievoli.",
+"liability.p4": "Il mancato rispetto da parte dell'utente di uno qualsiasi degli obblighi precedenti potrà comportare l'adozione delle misure opportune previste dalla legge e l'esercizio dei propri diritti o obblighi da parte dell'azienda, potendo arrivare alla cancellazione o al blocco dell'account dell'utente trasgressore, senza possibilità di alcun risarcimento per i danni causati.",
+"law.h2": "Legislazione",
+"law.p": "Le presenti Note Legali sono regolate, in ogni loro punto, e per quanto non specificato, dalla legge spagnola vigente.",
+"privacy.h1": "Informativa sulla Privacy e Protezione dei Dati",
+"privacy.p1": "In conformità con il Regolamento (UE) 2016/679 del 27 aprile 2016 relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, e la Legge Organica spagnola 3/2018 del 5 dicembre sulla Protezione dei Dati Personali e garanzia dei diritti digitali, il titolare del trattamento informa che i dati personali degli utenti raccolti tramite il sito web saranno incorporati e trattati in un archivio automatizzato di sua proprietà, registrato nel suo Registro delle Attività di Trattamento, e gestito esclusivamente allo scopo di amministrare il rapporto con gli interessati.",
+"privacy.p2": "Cliccando sul pulsante \"invia\" (o equivalente), l'utente acconsente al trattamento dei propri dati da parte del titolare e dichiara che le informazioni e i dati forniti sono veritieri, esatti, completi e aggiornati, essendo responsabile di qualsiasi danno derivante dalla mancata osservanza di tale obbligo. Affinché le informazioni fornite siano sempre aggiornate e prive di errori, l'utente dovrà comunicare le modifiche ai propri dati personali man mano che si verificano, nonché le rettifiche di dati errati qualora ne rilevi.",
+"privacy.p3": "Il titolare si impegna affinché i dati personali richiesti siano strettamente necessari per svolgere il servizio richiesto. Allo stesso modo, in qualità di responsabile dell'archivio, si impegna a mantenere il segreto e la riservatezza sui dati personali forniti, adottando a tal fine tutte le misure di sicurezza necessarie per evitarne la perdita, la modifica senza consenso o l'accesso non autorizzato, in conformità con la normativa citata.",
+"privacy.p4": "Inoltre, in base a quanto disposto dalla Legge 34/2002 dell'11 luglio sui servizi della società dell'informazione e del commercio elettronico, il titolare si impegna a non inviare pubblicità tramite posta elettronica senza aver prima ottenuto l'espressa autorizzazione del destinatario.",
+"privacy.p5": "La presente informativa sulla privacy si applica al trattamento dei dati degli utenti del sito www.mushbits.com.",
+"data.h2": "Dati raccolti",
+"data.p": "I dati raccolti tramite questo sito web, che il titolare del trattamento potrà utilizzare per la finalità per cui sono stati forniti, sono i seguenti:",
+"data.li1": "Dati identificativi: nome, email e telefono.",
+"purpose.h2": "Finalità e base giuridica del trattamento",
+"purpose.p1": "A seconda del modulo o della sezione a cui l'utente accede, e in base alle informazioni fornite, queste saranno utilizzate per le finalità descritte di seguito, pertanto l'utente accetta espressamente, liberamente e inequivocabilmente il trattamento dei propri dati secondo le seguenti finalità:",
+"purpose.li1": "a) Informazioni sui prodotti e servizi offerti dall'azienda.",
+"purpose.li2": "b) Mantenimento del contatto con i clienti o terzi tramite la sezione \"Contatto\".",
+"purpose.p2": "Il titolare del trattamento, qualora preveda un trattamento ulteriore dei dati personali per una finalità diversa da quella per cui sono stati raccolti, fornirà all'interessato, prima di tale trattamento ulteriore, informazioni sulla nuova finalità con cui saranno trattati i suoi dati personali e qualsiasi dichiarazione pertinente, richiedendo il suo consenso.",
+"purpose.p3": "Inoltre, quando il titolare del trattamento ottenga dati personali con mezzi diversi dalla cessione da parte dell'interessato, questi sarà informato della loro origine, del tipo di dati di cui si tratta, nonché della fonte da cui provengono.",
+"third.h2": "Dati di terzi",
+"third.p": "Nel caso in cui l'utente fornisca dati personali di terze persone, dichiara di aver informato preventivamente tali persone del contenuto dei dati forniti, della loro provenienza, dell'esistenza e finalità dell'archivio in cui sono contenuti i loro dati, dei destinatari di tale informazione, della possibilità di esercitare i diritti di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità, nonché dei dati identificativi della responsabile di questo sito web. A tal riguardo, è di sua esclusiva responsabilità informare di tale circostanza i terzi i cui dati ci vengono ceduti, non assumendosi la responsabile del trattamento alcuna responsabilità per il mancato rispetto di tale disposizione da parte dell'utente.",
+"recipients.h2": "Destinatari",
+"recipients.p": "I dati personali degli interessati saranno comunicati ai destinatari indicati di seguito:",
+"recipients.li1": "a) Ai responsabili del trattamento incaricati di svolgere determinate prestazioni di servizi quali servizi informatici e consulenza integrale.",
+"recipients.li2": "b) Alle autorità e agli organismi competenti, nella misura necessaria per il rispetto degli obblighi legali. Tali organismi sono o possono essere l'Amministrazione tributaria, la Previdenza Sociale, banche ed enti finanziari e corpi e forze di sicurezza dello stato.",
+"rights.h2": "Diritti",
+"rights.p1": "Si informa inoltre l'utente che può in qualsiasi momento esercitare i diritti di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità e opposizione riconosciuti dalla normativa, notificandolo al titolare i cui dati sono riportati all'inizio del presente documento.",
+"rights.li_a": "<strong>a) Diritto di accesso</strong> (art. 15 R.G.P.D. e art. 13 L.O.P.D.G.D.D.): diritto a ottenere informazioni sul trattamento dei propri dati personali, la finalità e l'origine.",
+"rights.li_b": "<strong>b) Diritto di rettifica</strong> (art. 16 R.G.P.D. e art. 14 L.O.P.D.G.D.D.): diritto a richiedere la modifica dei propri dati personali qualora siano errati o incompleti.",
+"rights.li_c": "<strong>c) Diritto alla cancellazione</strong> (art. 17 R.G.P.D. e art. 15 L.O.P.D.G.D.D.): diritto a richiedere l'eliminazione definitiva dei dati personali che risultino eccessivi o inadeguati. In particolare, l'utente potrà revocare il consenso prestato per l'invio di comunicazioni commerciali inviando un'email all'indirizzo del responsabile sopra indicato, indicando \"Annullamento Iscrizione\".",
+"rights.li_d": "<strong>d) Diritto alla limitazione</strong> (art. 18 R.G.P.D. e art. 16 L.O.P.D.G.D.D.): diritto a che i dati vengano contrassegnati in modo da evitare che il responsabile li tratti in futuro. Può applicarsi una limitazione in caso di contestazione dell'esattezza dei dati, trattamenti illeciti in cui l'interessato si oppone alla cancellazione, o quando i dati non sono più necessari per la finalità del trattamento ma l'interessato ne ha bisogno per la formulazione, l'esercizio o la difesa di reclami.",
+"rights.li_e": "<strong>e) Diritto alla portabilità</strong> (art. 20 R.G.P.D. e art. 17 L.O.P.D.G.D.D.): diritto a che chi tratta i propri dati personali li ceda o li trasferisca a un'altra azienda o professionista da lui indicato, in un formato strutturato, leggibile e automatizzato. Se si richiede una copia dei dati, il requisito è che il titolare del trattamento tratti i dati in modo automatizzato in un \"formato strutturato e di uso comune\". Se si richiede il trasferimento dei dati a un altro responsabile, i requisiti sono: che i dati siano trattati automaticamente dal responsabile, che siano stati forniti dalla persona interessata, o che il trattamento si basi sul consenso o su un contratto.",
+"rights.li_f": "<strong>f) Diritto di opposizione</strong> (art. 21 R.G.P.D. e art. 18 L.O.P.D.G.D.D.): diritto a richiedere che non venga fatto uso del trattamento dei propri dati personali o che esso cessi nei casi di prospezione commerciale.",
+"rights.li_g": "<strong>g) Diritto di non essere soggetto a decisioni individuali automatizzate</strong> (art. 22 R.G.P.D. e art. 18 L.O.P.D.G.D.D.): diritto a non essere soggetto a una decisione basata unicamente sul trattamento automatizzato, inclusa la profilazione, che produca effetti giuridici nei suoi confronti o lo riguardi in modo significativo in maniera simile.",
+"rights.p2": "Termine per esercitare tali diritti: un mese, o tre mesi nei casi più complessi, informando entro il primo mese dei motivi di tale ritardo.",
+"rights.p3": "Oltre a tutti questi diritti, l'interessato ha il diritto di presentare un reclamo all'Autorità di controllo di qualsiasi Stato dell'Unione Europea, qualora ritenga che il trattamento dei propri dati personali non sia conforme al R.G.P.D. o alla L.O.P.D.G.D.D.",
+"retention.h2": "Periodi di conservazione",
+"retention.p1": "I dati personali saranno conservati, di norma, fino al termine del rapporto tra il titolare del trattamento e l'interessato, salvo che quest'ultimo richieda in anticipo la loro cancellazione.",
+"retention.p2": "Una volta conclusa la relazione, nella misura in cui i dati personali degli interessati siano rilevanti ai fini della responsabilità dell'azienda nei confronti dei responsabili del trattamento, tali dati saranno conservati, debitamente bloccati, a disposizione delle autorità giudiziarie o delle pubbliche amministrazioni competenti, per l'esercizio delle responsabilità derivanti dal trattamento, per il periodo di prescrizione.",
+"security.h2": "Misure di sicurezza",
+"security.p": "Il titolare del trattamento ha adottato tutte le misure tecniche e organizzative necessarie per garantire la sicurezza e l'integrità dei dati personali trattati, nonché per evitarne la perdita, l'alterazione e/o l'accesso da parte di terzi non autorizzati. Fermo restando quanto sopra, l'utente riconosce e accetta che le misure di sicurezza su Internet non sono inviolabili.",
+"transfers.h2": "Trasferimenti verso paesi terzi",
+"transfers.p": "Non esistono trasferimenti internazionali al di fuori dell'Unione Europea.",
+"footer.legalNotice": "Note legali e privacy",
+"footer.cookiesPolicy": "Cookie policy",
+"footer.termsConditions": "Termini e condizioni"
+}
+   };
+
+  let currentLang = localStorage.getItem('mb_lang') || 'es';
+  const i18nCache = new Map();
+
+  function i18nCacheOriginal(){
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      if (!i18nCache.has(el)) i18nCache.set(el, {});
+      i18nCache.get(el).text = el.textContent;
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      if (!i18nCache.has(el)) i18nCache.set(el, {});
+      i18nCache.get(el).html = el.innerHTML;
+    });
+  }
+
+  function t(key, fallbackEs){
+    if (currentLang === 'es') return fallbackEs;
+    const dict = translations[currentLang];
+    return (dict && dict[key] !== undefined) ? dict[key] : fallbackEs;
+  }
+
+  function applyLanguage(lang){
+    if (lang !== 'es' && !translations[lang]) lang = 'es';
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      const cached = i18nCache.get(el);
+      const esVal = cached ? cached.text : el.textContent;
+      el.textContent = (lang === 'es') ? esVal : (translations[lang][key] !== undefined ? translations[lang][key] : esVal);
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      const cached = i18nCache.get(el);
+      const esVal = cached ? cached.html : el.innerHTML;
+      el.innerHTML = (lang === 'es') ? esVal : (translations[lang][key] !== undefined ? translations[lang][key] : esVal);
+    });
+    try { localStorage.setItem('mb_lang', lang); } catch(err) {}
+    document.querySelectorAll('.legal-lang button').forEach(btn => {
+      btn.setAttribute('aria-current', btn.dataset.lang === lang ? 'true' : 'false');
+    });
+  }
+
+  document.querySelectorAll('.legal-lang button').forEach(btn => {
+    btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+  });
+
+  i18nCacheOriginal();
+  applyLanguage(currentLang);
+</script>
+</body>
+</html>
