@@ -78,15 +78,32 @@
   }
   .eyebrow::before{content:""; width:26px; height:2px; background:var(--chili); display:inline-block;}
 
-  /* ---------- MEDIDOR DE ALTURA DE PAGINA ---------- */
+  /* ---------- MEDIDOR DE ALTURA DE PAGINA (cristal, colores mezclandose) ---------- */
   .scroll-progress{
-    position:fixed; top:0; left:0; width:100%; height:3px; z-index:200;
-    background:transparent; pointer-events:none;
+    position:fixed; top:0; left:0; width:100%; height:5px; z-index:200;
+    background:rgba(255,255,255,0.14);
+    backdrop-filter:blur(6px) saturate(160%);
+    -webkit-backdrop-filter:blur(6px) saturate(160%);
+    pointer-events:none;
   }
   .scroll-progress-bar{
-    height:100%; width:0%; transform-origin:left;
-    background:linear-gradient(90deg, var(--chili), var(--forest));
+    position:relative; height:100%; width:0%; transform-origin:left;
+    background:linear-gradient(90deg,
+      rgba(222,85,51,.7), rgba(201,154,62,.7), rgba(31,59,44,.75),
+      rgba(46,85,64,.7), rgba(222,85,51,.7));
+    background-size:300% 100%;
+    backdrop-filter:blur(5px) saturate(220%);
+    -webkit-backdrop-filter:blur(5px) saturate(220%);
+    box-shadow:0 0 14px rgba(31,59,44,.4), inset 0 1px 0 rgba(255,255,255,.55);
+    animation:progressBlend 7s linear infinite;
     transition:width .08s linear;
+  }
+  @keyframes progressBlend{
+    0%{background-position:0% 50%;}
+    100%{background-position:300% 50%;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .scroll-progress-bar{animation:none;}
   }
 
   /* ---------- NAV (liquid glass) ---------- */
