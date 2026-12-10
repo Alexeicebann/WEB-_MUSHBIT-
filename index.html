@@ -412,7 +412,7 @@
     transition:transform .25s ease, box-shadow .25s ease;
   }
   .format-card:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
-  .format-card.gama-lineal{background:var(--sage);}
+  .format-card.gama-lineal{background:#F3E8D0;}
   .format-card.gama-tienda{background:#F3E8D0;}
   .format-visual{display:flex; gap:10px; margin-bottom:6px;}
   .format-visual img{
@@ -422,6 +422,16 @@
   }
   .format-visual img:hover, .format-visual img:focus-visible{
     transform:translateY(-4px); box-shadow:0 20px 34px -16px rgba(31,59,44,.55);
+  }
+  .format-placeholder{
+    width:100%; aspect-ratio:9/4; border-radius:16px;
+    background:linear-gradient(135deg, var(--forest), var(--forest-2));
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 14px 28px -16px rgba(31,59,44,.4);
+  }
+  .format-placeholder-icon{
+    width:64px; height:64px; border-radius:50%; background:rgba(255,255,255,.16);
+    display:flex; align-items:center; justify-content:center;
   }
 
   /* ---------- LIGHTBOX (ver imagen ampliada) ---------- */
@@ -447,7 +457,7 @@
   .format-specs div{font-size:12.5px; color:var(--ink-soft);}
   .format-specs strong{display:block; font-size:22px; color:var(--forest); font-family:'Playfair Display',serif;}
   .format-card p.desc{font-size:14px; color:var(--ink-soft); line-height:1.6; margin:0;}
-  .format-card .btn{align-self:flex-start; margin-top:4px;}
+  .format-card .btn{align-self:flex-start; margin-top:auto;}
 
   /* ---------- LIFESTYLE ---------- */
   .lifestyle-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-bottom:48px;}
@@ -1273,6 +1283,13 @@
         <div class="format-card gama-lineal">
           <div class="format-tag">Formato Horeca</div>
           <h3>Expositor para bolsas de 150 g</h3>
+          <div class="format-visual">
+            <div class="format-placeholder" aria-hidden="true">
+              <span class="format-placeholder-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FBF9F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><line x1="4" y1="13" x2="20" y2="13"/><line x1="4" y1="17" x2="20" y2="17"/><line x1="9" y1="9" x2="9" y2="21"/><line x1="15" y1="9" x2="15" y2="21"/></svg>
+              </span>
+            </div>
+          </div>
           <div class="format-specs">
             <div><strong>12</strong>bolsas</div>
             <div><strong>150 g</strong>por bolsa</div>
