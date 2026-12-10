@@ -78,6 +78,17 @@
   }
   .eyebrow::before{content:""; width:26px; height:2px; background:var(--chili); display:inline-block;}
 
+  /* ---------- MEDIDOR DE ALTURA DE PAGINA ---------- */
+  .scroll-progress{
+    position:fixed; top:0; left:0; width:100%; height:3px; z-index:200;
+    background:transparent; pointer-events:none;
+  }
+  .scroll-progress-bar{
+    height:100%; width:0%; transform-origin:left;
+    background:linear-gradient(90deg, var(--chili), var(--forest));
+    transition:width .08s linear;
+  }
+
   /* ---------- NAV (liquid glass) ---------- */
   header.site{
     position:sticky; top:14px; z-index:100;
@@ -798,6 +809,7 @@
   <div class="nojs-banner">Estás viendo una vista previa. Para comprar y usar el carrito, abre esta página en Safari o Chrome, o escríbenos a <a href="mailto:info@mushbits.com">info@mushbits.com</a>.</div>
 </noscript>
 
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
 <header class="site" id="siteHeader">
   <div class="wrap navbar">
     <a class="logo" href="#top" aria-label="Mushbits">
@@ -1288,13 +1300,6 @@
         <div class="format-card gama-lineal">
           <div class="format-tag">Formato Horeca</div>
           <h3>Expositor para bolsas de 150 g</h3>
-          <div class="format-visual">
-            <div class="format-placeholder" aria-hidden="true">
-              <span class="format-placeholder-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FBF9F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><line x1="4" y1="13" x2="20" y2="13"/><line x1="4" y1="17" x2="20" y2="17"/><line x1="9" y1="9" x2="9" y2="21"/><line x1="15" y1="9" x2="15" y2="21"/></svg>
-              </span>
-            </div>
-          </div>
           <div class="format-specs">
             <div><strong>12</strong>bolsas</div>
             <div><strong>150 g</strong>por bolsa</div>
@@ -2089,6 +2094,12 @@
   const header = document.getElementById('siteHeader');
   window.addEventListener('scroll', () => {
     header.classList.toggle('scrolled', window.scrollY > 12);
+    const scrollProgressBar = document.getElementById('scrollProgressBar');
+    if (scrollProgressBar) {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+      scrollProgressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }
   });
 
   // Mobile menu
