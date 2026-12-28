@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mushbits.com/</loc>
+    <image:image><image:loc>https://mushbits.com/img/chips-shiitake-original-mushbits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/chips-shiitake-sal-marina-mushbits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/chips-shiitake-picante-mushbits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/pack-mixto-chips-shiitake-mushbits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/expositor-chips-shiitake-original.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/expositor-chips-shiitake-sal-marina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/expositor-chips-shiitake-picante.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/amigos-compartiendo-chips-shiitake-mushbits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/chips-shiitake-mushbits-terraza-vino.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mushbits.com/img/mushbits-chips-shiitake.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://mushbits.com/terminos-condiciones.html</loc></url>
+  <url><loc>https://mushbits.com/aviso-legal.html</loc></url>
+  <url><loc>https://mushbits.com/politica-cookies.html</loc></url>
+</urlset>

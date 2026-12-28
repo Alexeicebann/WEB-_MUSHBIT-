@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mushbits — Te llevamos a la nueva web</title>
+<script>
+(function () {
+  var p = location.pathname.toLowerCase();
+  var to = '/';
+  if (/^\/(tienda|producto|product|carrito|cart|finalizar-compra|checkout|shop|category|categoria)/.test(p)) to = '/#sabores';
+  else if (/^\/(contacto|contact)/.test(p)) to = '/#contacto';
+  else if (/^\/(terminos|condiciones)/.test(p)) to = '/terminos-condiciones.html';
+  else if (/^\/(aviso-legal|legal)/.test(p)) to = '/aviso-legal.html';
+  else if (/^\/(politica-de-cookies|cookies)/.test(p)) to = '/politica-cookies.html';
+  else if (/^\/(nosotros|sobre-nosotros|about|historia)/.test(p)) to = '/#equipo';
+  location.replace(to);
+})();
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FBF7EE;color:#1F3B2D;font-family:Montserrat,system-ui,sans-serif;text-align:center;padding:24px}
+  a{color:#DE5533;font-weight:600}
+</style>
+</head>
+<body>
+  <main>
+    <h1 style="font-family:'Playfair Display',Georgia,serif">Hemos estrenado web</h1>
+    <p>Esta página ya no existe. Te llevamos a la nueva…</p>
+    <p><a href="/">Ir a mushbits.com</a></p>
+  </main>
+</body>
+</html>
