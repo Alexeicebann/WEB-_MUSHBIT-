@@ -9,6 +9,7 @@
 <title>Mushbits — Del bosque a tu boca</title>
 <meta name="description" content="Chips de shiitake frito al vacío a baja temperatura. Sin gluten, 100% vegano, elaborado en La Rioja. Tres sabores — Original, Sal Marina y Picante — y un pack mixto para probarlos todos.">
 <meta name="robots" content="index, follow">
+<link rel="alternate" type="text/markdown" href="https://mushbits.com/llms.txt" title="Información oficial de Mushbits para asistentes de IA">
 <link rel="canonical" href="https://mushbits.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
@@ -832,17 +833,315 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Mushbits",
-  "alternateName": "Mushbit's",
-  "url": "https://mushbits.com/",
-  "logo": "https://mushbits.com/assets/logo/mushbits-logo-forest.png",
-  "image": "https://mushbits.com/img/mushbits-chips-shiitake.jpg",
-  "description": "Chips de shiitake fritos al vacío a baja temperatura, pensados y desarrollados en La Rioja.",
-  "sameAs": [
-    "https://www.instagram.com/mush.bits/",
-    "https://www.tiktok.com/@mushbits",
-    "https://www.facebook.com/profile.php?id=61594071114889"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mushbits.com/#organization",
+      "name": "Mushbits",
+      "alternateName": [
+        "Mushbit's",
+        "Mushbits Shiitake Chips"
+      ],
+      "url": "https://mushbits.com/",
+      "logo": "https://mushbits.com/assets/logo/mushbits-logo-forest.png",
+      "image": "https://mushbits.com/img/mushbits-chips-shiitake.jpg",
+      "description": "Marca de chips de seta shiitake fritos al vacío a baja temperatura (85 °C) en aceite de girasol, pensados y desarrollados en La Rioja. Sin gluten, sin lactosa y 100% veganos. Sabores Original, Sal Marina y Picante.",
+      "foundingDate": "2025",
+      "founder": {
+        "@type": "Person",
+        "name": "Héctor Hernando Calvo"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "La Rioja",
+        "addressCountry": "ES"
+      },
+      "email": "info@mushbits.com",
+      "telephone": "+34 622 684 812",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "info@mushbits.com",
+          "telephone": "+34 622 684 812",
+          "areaServed": "ES",
+          "availableLanguage": [
+            "es",
+            "en",
+            "fr",
+            "pt",
+            "ca"
+          ],
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/mush.bits/",
+        "https://www.tiktok.com/@mushbits",
+        "https://www.facebook.com/profile.php?id=61594071114889"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mushbits.com/#website",
+      "url": "https://mushbits.com/",
+      "name": "Mushbits",
+      "inLanguage": [
+        "es",
+        "en",
+        "fr",
+        "pt",
+        "ca"
+      ],
+      "publisher": {
+        "@id": "https://mushbits.com/#organization"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://mushbits.com/#fl-original",
+      "name": "Mushbits Chips Shiitake Original — value pack 12 × 20 g",
+      "image": "https://mushbits.com/img/chips-shiitake-original-mushbits.jpg",
+      "description": "Chips de shiitake con solo tres ingredientes: shiitake cultivado (Lentinula edodes), maltosa y aceite de girasol. 403 kcal, 7 g de proteína y 9,5 g de grasas por 100 g. Caja de 12 bolsas de 20 g.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mushbits"
+      },
+      "category": "Snacks de seta shiitake",
+      "offers": {
+        "@type": "Offer",
+        "price": "7.92",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://mushbits.com/#sabores",
+        "seller": {
+          "@id": "https://mushbits.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "EUR"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "ES"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 3,
+              "maxValue": 8,
+              "unitCode": "DAY"
+            }
+          }
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://mushbits.com/#fl-sal",
+      "name": "Mushbits Chips Shiitake Sal Marina — value pack 12 × 20 g",
+      "image": "https://mushbits.com/img/chips-shiitake-sal-marina-mushbits.jpg",
+      "description": "Chips de shiitake con sal marina, pimienta negra, cebolla, albahaca y tomillo. 405 kcal, 6,6 g de proteína y 10 g de grasas por 100 g. Caja de 12 bolsas de 20 g.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mushbits"
+      },
+      "category": "Snacks de seta shiitake",
+      "offers": {
+        "@type": "Offer",
+        "price": "7.92",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://mushbits.com/#sabores",
+        "seller": {
+          "@id": "https://mushbits.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "EUR"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "ES"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 3,
+              "maxValue": 8,
+              "unitCode": "DAY"
+            }
+          }
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://mushbits.com/#fl-picante",
+      "name": "Mushbits Chips Shiitake Picante — value pack 12 × 20 g",
+      "image": "https://mushbits.com/img/chips-shiitake-picante-mushbits.jpg",
+      "description": "Chips de shiitake con pimentón picante, ajo y comino. 397 kcal, 7 g de proteína y 8,5 g de grasas por 100 g. Caja de 12 bolsas de 20 g.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mushbits"
+      },
+      "category": "Snacks de seta shiitake",
+      "offers": {
+        "@type": "Offer",
+        "price": "7.92",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://mushbits.com/#sabores",
+        "seller": {
+          "@id": "https://mushbits.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "EUR"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "ES"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 3,
+              "maxValue": 8,
+              "unitCode": "DAY"
+            }
+          }
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://mushbits.com/#fl-mixto",
+      "name": "Mushbits Pack Mixto Chips Shiitake — 12 × 20 g (4 de cada sabor)",
+      "image": "https://mushbits.com/img/pack-mixto-chips-shiitake-mushbits.jpg",
+      "description": "Caja de 12 bolsas de 20 g para probar los tres sabores: 4 de Original, 4 de Sal Marina y 4 de Picante.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mushbits"
+      },
+      "category": "Snacks de seta shiitake",
+      "offers": {
+        "@type": "Offer",
+        "price": "7.92",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://mushbits.com/#sabores",
+        "seller": {
+          "@id": "https://mushbits.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "EUR"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "ES"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 3,
+              "maxValue": 8,
+              "unitCode": "DAY"
+            }
+          }
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mushbits.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Los chips de shiitake son aptos para veganos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, los tres sabores son 100% vegetales, sin ingredientes de origen animal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda el envío?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los pedidos se tramitan el mismo día (hasta las 9:30 h) y se entregan en un plazo de 3 a 8 días. Envío gratuito. Cobertura nacional, salvo Canarias, Ceuta y Melilla — escríbenos para consultar esos envíos o los internacionales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura abierta una bolsa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recomendamos consumir en 3 días tras abrir, bien cerrada, para conservar el punto crujiente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo comprar sabores mezclados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El Pack Mixto trae 12 bolsas: 4 de Original, 4 de Sal Marina y 4 de Picante. Puedes añadirlo directamente desde \"Elige tu sabor\", junto a los tres sabores individuales."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
