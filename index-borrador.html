@@ -399,7 +399,13 @@
   .shop-add:hover{background:var(--forest-2); transform:translateY(-2px);}
 
   /* ---------- NUTRITION ---------- */
-  .nutrition{background:var(--forest); color:#F3EFE3;}
+  .nutrition{background:var(--forest); color:#F3EFE3; position:relative; overflow:hidden;}
+  .nutrition::before, .nutrition::after{
+    content:''; position:absolute; z-index:0; border-radius:50%; filter:blur(60px); pointer-events:none;
+  }
+  .nutrition::before{width:420px; height:420px; top:-180px; right:-130px; background:radial-gradient(circle, rgba(201,154,62,.3), transparent 70%);}
+  .nutrition::after{width:360px; height:360px; bottom:-170px; left:-110px; background:radial-gradient(circle, rgba(243,239,227,.12), transparent 70%);}
+  .nutrition .wrap{position:relative; z-index:1;}
   .nutrition .eyebrow{color:var(--gold);}
   .nutrition .eyebrow::before{background:var(--gold);}
   .nutrition h2{color:#fff;}
@@ -451,7 +457,13 @@
   .team-card p{font-size:13px; color:var(--ink-soft); line-height:1.6; margin:0; font-style:italic;}
 
   /* ---------- FORMATOS / CANAL PROFESIONAL ---------- */
-  .formats{background:var(--cream-2);}
+  .formats{background:var(--cream-2); position:relative; overflow:hidden;}
+  .formats::before, .formats::after{
+    content:''; position:absolute; z-index:0; border-radius:50%; filter:blur(55px); pointer-events:none;
+  }
+  .formats::before{width:360px; height:360px; top:-150px; left:-110px; background:radial-gradient(circle, rgba(222,85,51,.16), transparent 70%);}
+  .formats::after{width:300px; height:300px; bottom:-140px; right:-90px; background:radial-gradient(circle, rgba(46,85,64,.18), transparent 70%);}
+  .formats .wrap{position:relative; z-index:1;}
   .formats-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:28px;}
   .format-card{
     border-radius:28px; padding:38px; display:flex; flex-direction:column; gap:16px;
@@ -516,7 +528,13 @@
   }
 
   /* ---------- TESTIMONIALS ---------- */
-  .testi{background:var(--cream-2);}
+  .testi{background:var(--cream-2); position:relative; overflow:hidden;}
+  .testi::before, .testi::after{
+    content:''; position:absolute; z-index:0; border-radius:50%; filter:blur(55px); pointer-events:none;
+  }
+  .testi::before{width:340px; height:340px; top:-140px; right:-100px; background:radial-gradient(circle, rgba(201,154,62,.22), transparent 70%);}
+  .testi::after{width:320px; height:320px; bottom:-150px; left:-100px; background:radial-gradient(circle, rgba(231,239,223,.5), transparent 70%);}
+  .testi .wrap{position:relative; z-index:1;}
   .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
   .testi-card{background:#fff; border-radius:20px; padding:30px; border:1px solid var(--line);}
   .stars{color:var(--gold); font-size:15px; letter-spacing:2px; margin-bottom:16px;}
@@ -649,7 +667,13 @@
   }
 
   /* ---------- CONTACTO ---------- */
-  .contact{background:var(--sage-2);}
+  .contact{background:var(--sage-2); position:relative; overflow:hidden;}
+  .contact::before, .contact::after{
+    content:''; position:absolute; z-index:0; border-radius:50%; filter:blur(55px); pointer-events:none;
+  }
+  .contact::before{width:380px; height:380px; top:-160px; left:-110px; background:radial-gradient(circle, rgba(222,85,51,.18), transparent 70%);}
+  .contact::after{width:320px; height:320px; bottom:-150px; right:-100px; background:radial-gradient(circle, rgba(251,249,243,.6), transparent 70%);}
+  .contact .wrap{position:relative; z-index:1;}
   .contact-card{background:var(--forest); color:#F3EFE3; border-radius:28px; padding:56px;}
   .contact-card .eyebrow{color:var(--gold); justify-content:center;}
   .contact-card .eyebrow::before{background:var(--gold);}
@@ -834,7 +858,13 @@
   .nojs-banner a{text-decoration:underline; font-weight:700;}
   /* Dónde comprar: tiendas y distribuidores */
   .navlinks a[hidden], .mobile-nav a[hidden], section[hidden], .loc-tabs[hidden], .loc-tab[hidden]{display:none !important;}
-  .locator{background:var(--cream-2);}
+  .locator{background:var(--cream-2); position:relative; overflow:hidden;}
+  .locator::before, .locator::after{
+    content:''; position:absolute; z-index:0; border-radius:50%; filter:blur(55px); pointer-events:none;
+  }
+  .locator::before{width:360px; height:360px; top:-150px; right:-110px; background:radial-gradient(circle, rgba(46,85,64,.16), transparent 70%);}
+  .locator::after{width:300px; height:300px; bottom:-140px; left:-90px; background:radial-gradient(circle, rgba(222,85,51,.14), transparent 70%);}
+  .locator .wrap{position:relative; z-index:1;}
   .locator .section-head{margin-bottom:28px;}
   .loc-tabs{display:inline-flex; gap:4px; padding:5px; border-radius:50px; background:#fff; border:1px solid var(--line); margin-bottom:18px;}
   .loc-tab{padding:10px 22px; border-radius:50px; border:0; background:transparent; font-family:inherit; font-size:14px; font-weight:700; color:var(--ink-soft); cursor:pointer;}
