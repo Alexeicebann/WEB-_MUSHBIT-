@@ -626,6 +626,20 @@
     .logo-img{animation:none;}
   }
 
+  /* ---------- HISTORIA: los parrafos aparecen uno a uno al bajar ---------- */
+  #equipo .section-head p:nth-of-type(1){transition-delay:0s;}
+  #equipo .section-head p:nth-of-type(2){transition-delay:.15s;}
+  #equipo .section-head p:nth-of-type(3){transition-delay:.3s;}
+
+  /* ---------- ICONOS: trazo que se dibuja + aparicion ---------- */
+  .benefit-card .ic{opacity:0; transform:scale(.75) rotate(-6deg); transition:opacity .45s ease, transform .5s cubic-bezier(.2,.8,.2,1);}
+  .benefit-card.in-view .ic{opacity:1; transform:none;}
+  .benefit-card .ic path, .benefit-card .ic rect{transition:stroke-dashoffset 1s cubic-bezier(.2,.8,.2,1);}
+  @media (prefers-reduced-motion: reduce){
+    .benefit-card .ic{opacity:1; transform:none; transition:none;}
+    .benefit-card .ic path, .benefit-card .ic rect{transition:none !important; stroke-dashoffset:0 !important;}
+  }
+
   /* ---------- AMBIENTE: manchas de color suaves tras secciones clave ---------- */
   .orbs{position:absolute; inset:0; overflow:hidden; z-index:0; pointer-events:none;}
   .orb{position:absolute; border-radius:50%; filter:blur(60px); opacity:.5; animation:orbDrift 20s ease-in-out infinite alternate;}
@@ -3227,17 +3241,41 @@
   }
   const countEls = document.querySelectorAll('.count-num');
 
+  // Iconos de "Por qué shiitake": prepara cada trazo para dibujarse al entrar en pantalla
+  const benefitCards = document.querySelectorAll('.benefit-card');
+  benefitCards.forEach(card => {
+    card.querySelectorAll('.ic path, .ic rect').forEach(shape => {
+      try {
+        const len = shape.getTotalLength();
+        shape.style.strokeDasharray = len;
+        shape.style.strokeDashoffset = len;
+      } catch (e) {}
+    });
+  });
+  function drawIcon(card) {
+    card.querySelectorAll('.ic path, .ic rect').forEach(shape => {
+      shape.style.strokeDashoffset = '0';
+    });
+  }
+
+  // "De la seta al bocado": cada párrafo aparece por su cuenta según se baja,
+  // no todos a la vez con el resto de la cabecera de sección.
+  const storyParas = document.querySelectorAll('#equipo .section-head p');
+  storyParas.forEach(p => p.classList.add('reveal'));
+
   if ('IntersectionObserver' in window) {
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('in-view');
+          if (entry.target.classList.contains('benefit-card')) drawIcon(entry.target);
           revealObserver.unobserve(entry.target);
         }
       });
     }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
     revealEls.forEach(el => revealObserver.observe(el));
     headings.forEach(el => revealObserver.observe(el));
+    storyParas.forEach(el => revealObserver.observe(el));
 
     const countObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
@@ -3251,6 +3289,8 @@
   } else {
     revealEls.forEach(el => el.classList.add('in-view'));
     headings.forEach(el => el.classList.add('in-view'));
+    storyParas.forEach(el => el.classList.add('in-view'));
+    benefitCards.forEach(drawIcon);
   }
 
   // ---------- Vídeo del hero sincronizado con el scroll ----------
